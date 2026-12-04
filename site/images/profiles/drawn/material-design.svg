@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Material Design profile study</title>
+<rect x="0" y="0" width="240" height="170" fill="#e4e6ed" rx="0" stroke="none" stroke-width="1"/>
+<rect x="15" y="13" width="210" height="144" fill="#faf9fd" rx="3" stroke="none" stroke-width="1"/>
+<rect x="15" y="13" width="210" height="50" fill="#65548d" rx="3" stroke="none" stroke-width="1"/>
+<path d="M15 62l66-49h64L79 63Z" fill="#806aa6" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="27" y="48" fill="#fffbef" font-family="Arial" font-size="16" font-weight="750">Ada’s workspace</text>
+<rect x="27" y="76" width="184" height="55" fill="#d6d4df" rx="3" stroke="none" stroke-width="1"/>
+<rect x="26" y="73" width="184" height="55" fill="white" rx="3" stroke="none" stroke-width="1"/>
+<ellipse cx="46" cy="92" rx="10" ry="10" fill="#d7c6ed" stroke="none" stroke-width="1"/>
+<path d="M42 92l3 3 6-7" fill="none" stroke="#715498" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="63" y="92" fill="#172023" font-family="Arial" font-size="10" font-weight="750">Repository release</text>
+<text x="63" y="105" fill="#777383" font-family="Arial" font-size="7" font-weight="500">Orbit CLI • version 1.4</text>
+<text x="64" y="120" fill="#65548d" font-family="monospace" font-size="6.5" font-weight="650">VIEW PROJECT</text>
+<ellipse cx="195" cy="63" rx="14" ry="14" fill="#55476b" stroke="none" stroke-width="1"/>
+<ellipse cx="195" cy="60" rx="14" ry="14" fill="#f1ae72" stroke="none" stroke-width="1"/>
+<path d="M189 60h12m-6-6v12" fill="none" stroke="#483646" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

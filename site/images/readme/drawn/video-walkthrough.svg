@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Video walkthrough README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#d0d8e5"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="25" y="52" font-family="Georgia,serif" font-size="19" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Field recorder</text>
+<rect x="25" y="61" width="185" height="79" rx="3" fill="#263e57"/>
+<path d="M32.0 94.0 L35.4 97.4 L38.9 100.6 L42.3 103.6 L45.8 106.2 L49.2 108.2 L52.6 109.6 L56.1 110.4 L59.5 110.6 L63.0 110.1 L66.4 108.9 L69.8 107.3 L73.3 105.3 L76.7 102.9 L80.2 100.4 L83.6 97.8 L87.0 95.3 L90.5 93.0 L93.9 90.9 L97.4 89.3 L100.8 88.0 L104.2 87.3 L107.7 87.0 L111.1 87.1 L114.6 87.6 L118.0 88.3 L121.4 89.3 L124.9 90.4 L128.3 91.5 L131.8 92.5 L135.2 93.3 L138.6 93.9 L142.1 94.1 L145.5 94.0 L149.0 93.6 L152.4 92.8 L155.8 91.8 L159.3 90.6 L162.7 89.3 L166.2 88.0 L169.6 86.7 L173.0 85.7 L176.5 85.0 L179.9 84.6 L183.4 84.7 L186.8 85.3 L190.2 86.4 L193.7 88.0 L197.1 90.0 L200.6 92.4 L204.0 95.1" fill="none" stroke="#8dc9c2" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="118" cy="94" r="14" fill="#263b38"/>
+<path d="M114 87l11 7 -11 7Z" fill="#fffdf5" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M34 126L199 126" fill="none" stroke="#6d8591" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M34 126L79 126" fill="none" stroke="#e8b65f" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="79" cy="126" r="3" fill="#e8b65f"/>
+<text x="25" y="151" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">00:12 / 01:04   WALKTHROUGH</text>
+</svg>

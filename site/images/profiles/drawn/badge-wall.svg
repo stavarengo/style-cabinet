@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Badge Wall profile study</title>
+<rect x="0" y="0" width="240" height="170" fill="#202a34" rx="0" stroke="none" stroke-width="1"/>
+<text x="14" y="22" fill="#fffbef" font-family="monospace" font-size="6.5" font-weight="650">README / STACK</text>
+<text x="14" y="47" fill="#bfc9d3" font-family="monospace" font-size="6.5" font-weight="650">LANGUAGES</text>
+<rect x="14" y="54" width="64" height="16" fill="#465058" rx="3" stroke="none" stroke-width="1"/>
+<rect x="37" y="54" width="41" height="16" fill="#9b694f" rx="2" stroke="none" stroke-width="1"/>
+<path d="M25 58q0 4 4 4q-4 0 -4 4q0 -4 -4 -4q4 0 4 -4Z" fill="#fffbef" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="41" y="65" fill="#fffbef" font-family="monospace" font-size="7" font-weight="500">Rust</text>
+<rect x="85" y="54" width="64" height="16" fill="#465058" rx="3" stroke="none" stroke-width="1"/>
+<rect x="108" y="54" width="41" height="16" fill="#567c96" rx="2" stroke="none" stroke-width="1"/>
+<path d="M96 58q0 4 4 4q-4 0 -4 4q0 -4 -4 -4q4 0 4 -4Z" fill="#fffbef" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="112" y="65" fill="#fffbef" font-family="monospace" font-size="7" font-weight="500">Go</text>
+<rect x="156" y="54" width="64" height="16" fill="#465058" rx="3" stroke="none" stroke-width="1"/>
+<rect x="179" y="54" width="41" height="16" fill="#657f66" rx="2" stroke="none" stroke-width="1"/>
+<path d="M167 58q0 4 4 4q-4 0 -4 4q0 -4 -4 -4q4 0 4 -4Z" fill="#fffbef" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="183" y="65" fill="#fffbef" font-family="monospace" font-size="7" font-weight="500">Lua</text>
+<text x="14" y="88" fill="#bfc9d3" font-family="monospace" font-size="6.5" font-weight="650">TOOLING</text>
+<rect x="14" y="95" width="64" height="16" fill="#465058" rx="3" stroke="none" stroke-width="1"/>
+<rect x="37" y="95" width="41" height="16" fill="#567c96" rx="2" stroke="none" stroke-width="1"/>
+<path d="M25 99q0 4 4 4q-4 0 -4 4q0 -4 -4 -4q4 0 4 -4Z" fill="#fffbef" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="41" y="106" fill="#fffbef" font-family="monospace" font-size="7" font-weight="500">Git</text>
+<rect x="85" y="95" width="64" height="16" fill="#465058" rx="3" stroke="none" stroke-width="1"/>
+<rect x="108" y="95" width="41" height="16" fill="#657f66" rx="2" stroke="none" stroke-width="1"/>
+<path d="M96 99q0 4 4 4q-4 0 -4 4q0 -4 -4 -4q4 0 4 -4Z" fill="#fffbef" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="112" y="106" fill="#fffbef" font-family="monospace" font-size="7" font-weight="500">Docker</text>
+<rect x="156" y="95" width="64" height="16" fill="#465058" rx="3" stroke="none" stroke-width="1"/>
+<rect x="179" y="95" width="41" height="16" fill="#9b694f" rx="2" stroke="none" stroke-width="1"/>
+<path d="M167 99q0 4 4 4q-4 0 -4 4q0 -4 -4 -4q4 0 4 -4Z" fill="#fffbef" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="183" y="106" fill="#fffbef" font-family="monospace" font-size="7" font-weight="500">Vim</text>
+<text x="14" y="129" fill="#bfc9d3" font-family="monospace" font-size="6.5" font-weight="650">BUILDS</text>
+<rect x="14" y="136" width="64" height="16" fill="#465058" rx="3" stroke="none" stroke-width="1"/>
+<rect x="37" y="136" width="41" height="16" fill="#657f66" rx="2" stroke="none" stroke-width="1"/>
+<path d="M25 140q0 4 4 4q-4 0 -4 4q0 -4 -4 -4q4 0 4 -4Z" fill="#fffbef" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="41" y="147" fill="#fffbef" font-family="monospace" font-size="7" font-weight="500">pass</text>
+<rect x="85" y="136" width="64" height="16" fill="#465058" rx="3" stroke="none" stroke-width="1"/>
+<rect x="108" y="136" width="41" height="16" fill="#9b694f" rx="2" stroke="none" stroke-width="1"/>
+<path d="M96 140q0 4 4 4q-4 0 -4 4q0 -4 -4 -4q4 0 4 -4Z" fill="#fffbef" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="112" y="147" fill="#fffbef" font-family="monospace" font-size="7" font-weight="500">98%</text>
+<rect x="156" y="136" width="64" height="16" fill="#465058" rx="3" stroke="none" stroke-width="1"/>
+<rect x="179" y="136" width="41" height="16" fill="#567c96" rx="2" stroke="none" stroke-width="1"/>
+<path d="M167 140q0 4 4 4q-4 0 -4 4q0 -4 -4 -4q4 0 4 -4Z" fill="#fffbef" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="183" y="147" fill="#fffbef" font-family="monospace" font-size="7" font-weight="500">MIT</text>
+</svg>

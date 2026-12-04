@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Retro terminal profile README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#d8cde0"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="21" y="36" width="192" height="109" rx="6" fill="#1c302c"/>
+<rect x="27" y="42" width="180" height="13" rx="3" fill="#32453c"/>
+<circle cx="34" cy="48" r="1.8" fill="#dba5a4"/>
+<circle cx="41" cy="48" r="1.8" fill="#e8b65f"/>
+<circle cx="48" cy="48" r="1.8" fill="#578071"/>
+<text x="33" y="73" font-family="Menlo,monospace" font-size="10" font-weight="400" fill="#a9d6a5" text-anchor="start" xml:space="preserve">$ whoami</text>
+<text x="33" y="90" font-family="Menlo,monospace" font-size="10" font-weight="400" fill="#fffdf5" text-anchor="start" xml:space="preserve">sam, systems engineer</text>
+<text x="33" y="107" font-family="Menlo,monospace" font-size="10" font-weight="400" fill="#a9d6a5" text-anchor="start" xml:space="preserve">$ cat projects</text>
+<text x="33" y="124" font-family="Menlo,monospace" font-size="10" font-weight="400" fill="#fffdf5" text-anchor="start" xml:space="preserve">fieldkit    tide</text>
+<rect x="135" y="116" width="6" height="11" rx="0" fill="#a9d6a5"/>
+</svg>

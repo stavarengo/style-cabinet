@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Design philosophy essay README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#e9d8b8"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="25" y="60" font-family="Georgia,serif" font-size="24" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Why events?</text>
+<text x="25" y="81" font-family="Georgia,serif" font-size="11" font-weight="400" fill="#263b38" text-anchor="start" xml:space="preserve">A UI changes over time.</text>
+<path d="M26 92L26 121" fill="none" stroke="#578071" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="37" y="103" font-family="Georgia,serif" font-size="13" font-weight="400" fill="#263b38" text-anchor="start" xml:space="preserve">“Model the transitions.</text>
+<text x="37" y="118" font-family="Georgia,serif" font-size="13" font-weight="400" fill="#263b38" text-anchor="start" xml:space="preserve">Then draw the view.”</text>
+<circle cx="30" cy="139" r="3" fill="#578071"/>
+<text x="37" y="142" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">idle</text>
+<path d="M69 139L85 139" fill="none" stroke="#536762" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="92" cy="139" r="3" fill="#578071"/>
+<text x="99" y="142" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">edit</text>
+<path d="M131 139L147 139" fill="none" stroke="#536762" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="154" cy="139" r="3" fill="#578071"/>
+<text x="161" y="142" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">saved</text>
+</svg>

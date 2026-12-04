@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Language gateway README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#cadbc3"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="47" cy="65" r="21" fill="#d8e6d9"/>
+<path d="M26 65h42M29 55h36M29 75h36M47 44q-17 20 0 42 17 -22 0 -42Z" fill="none" stroke="#578071" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="80" y="74" font-family="Georgia,serif" font-size="24" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Fieldkit</text>
+<rect x="25" y="94" width="53" height="16" rx="3" fill="#263b38"/>
+<text x="51.5" y="105" font-family="Helvetica,Arial,sans-serif" font-size="8" font-weight="650" fill="#fffdf5" text-anchor="middle" xml:space="preserve">English</text>
+<rect x="81" y="94" width="65" height="16" rx="3" fill="#578071"/>
+<text x="113.5" y="105" font-family="Helvetica,Arial,sans-serif" font-size="8" font-weight="650" fill="#fffdf5" text-anchor="middle" xml:space="preserve">Português</text>
+<rect x="149" y="94" width="59" height="16" rx="3" fill="#497caf"/>
+<text x="178.5" y="105" font-family="Helvetica,Arial,sans-serif" font-size="8" font-weight="650" fill="#fffdf5" text-anchor="middle" xml:space="preserve">日本語</text>
+<path d="M25 121L210 121" fill="none" stroke="#b3c1b9" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="25" y="142" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Getting started</text>
+</svg>

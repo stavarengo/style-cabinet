@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Equation-led research note README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#c5dcdb"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="25" y="52" font-family="Georgia,serif" font-size="19" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Loss function</text>
+<text x="25" y="84" font-family="Georgia,serif" font-size="17" font-weight="400" fill="#263b38" text-anchor="start" xml:space="preserve">L = (y − p)²</text>
+<text x="25" y="112" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">y = 4, p = 3</text>
+<rect x="25" y="122" width="53" height="16" rx="3" fill="#578071"/>
+<text x="51.5" y="133" font-family="Helvetica,Arial,sans-serif" font-size="8" font-weight="650" fill="#fffdf5" text-anchor="middle" xml:space="preserve">L = 1</text>
+<path d="M125 64V132H207M126 70Q165 182 202 70" fill="none" stroke="#536762" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M131 76Q165 181 199 76" fill="none" stroke="#497caf" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="185" cy="108" r="3" fill="#e8b65f"/>
+</svg>

@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Descriptive / Markdown-native profile study</title>
+<rect x="0" y="0" width="240" height="170" fill="#f7f8fa" rx="0" stroke="none" stroke-width="1"/>
+<rect x="13" y="12" width="214" height="146" fill="white" rx="4" stroke="#cfd5dc" stroke-width="1"/>
+<text x="23" y="29" fill="#586270" font-family="monospace" font-size="6.5" font-weight="650">▤  README.md</text>
+<text x="23" y="55" fill="#172023" font-family="Arial" font-size="17" font-weight="750">Hi, I’m Ada</text>
+<path d="M23 61L215 61" fill="none" stroke="#d3d9df" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="23" y="78" fill="#172023" font-family="Arial" font-size="8" font-weight="500">I build tools for the command line.</text>
+<text x="23" y="98" fill="#172023" font-family="Arial" font-size="10" font-weight="750">Pinned projects</text>
+<ellipse cx="27" cy="112" rx="1.5" ry="1.5" fill="#172023" stroke="none" stroke-width="1"/>
+<path d="M35 106h6l3 3v7h-9Z" fill="none" stroke="#6d7f90" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="49" y="114" fill="#336ba5" font-family="Arial" font-size="8" font-weight="500">Fern CLI</text>
+<path d="M49 115L78.6 115" fill="none" stroke="#336ba5" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="27" cy="126" rx="1.5" ry="1.5" fill="#172023" stroke="none" stroke-width="1"/>
+<path d="M35 120h6l3 3v7h-9Z" fill="none" stroke="#6d7f90" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="49" y="128" fill="#336ba5" font-family="Arial" font-size="8" font-weight="500">Tide parser</text>
+<path d="M49 129L89.7 129" fill="none" stroke="#336ba5" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="27" cy="140" rx="1.5" ry="1.5" fill="#172023" stroke="none" stroke-width="1"/>
+<path d="M35 134h6l3 3v7h-9Z" fill="none" stroke="#6d7f90" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="49" y="142" fill="#336ba5" font-family="Arial" font-size="8" font-weight="500">Orbit docs</text>
+<path d="M49 143L86 143" fill="none" stroke="#336ba5" stroke-width="0.5" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Status badge strip README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#d8cde0"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="25" y="59" font-family="Georgia,serif" font-size="19" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Fieldkit</text>
+<rect x="25" y="72" width="80" height="18" rx="2" fill="#578071"/>
+<rect x="25" y="72" width="40.0" height="18" rx="0" fill="#263b38"/>
+<text x="45.0" y="84" font-family="Helvetica,Arial,sans-serif" font-size="8" font-weight="500" fill="#fffdf5" text-anchor="middle" xml:space="preserve">build</text>
+<text x="85.0" y="84" font-family="Helvetica,Arial,sans-serif" font-size="8" font-weight="600" fill="#fffdf5" text-anchor="middle" xml:space="preserve">passing</text>
+<rect x="107" y="72" width="99" height="18" rx="2" fill="#497caf"/>
+<rect x="107" y="72" width="49.5" height="18" rx="0" fill="#263b38"/>
+<text x="131.75" y="84" font-family="Helvetica,Arial,sans-serif" font-size="8" font-weight="500" fill="#fffdf5" text-anchor="middle" xml:space="preserve">coverage</text>
+<text x="181.25" y="84" font-family="Helvetica,Arial,sans-serif" font-size="8" font-weight="600" fill="#fffdf5" text-anchor="middle" xml:space="preserve">92%</text>
+<rect x="25" y="96" width="75" height="18" rx="2" fill="#8e7152"/>
+<rect x="25" y="96" width="40" height="18" rx="0" fill="#263b38"/>
+<text x="30" y="108" font-family="Helvetica,Arial,sans-serif" font-size="8" font-weight="400" fill="#fffdf5" text-anchor="start" xml:space="preserve">license</text>
+<text x="70" y="108" font-family="Helvetica,Arial,sans-serif" font-size="8" font-weight="400" fill="#fffdf5" text-anchor="start" xml:space="preserve">MIT</text>
+<path d="M25 125L210 125" fill="none" stroke="#b3c1b9" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="25" y="143" font-family="Georgia,serif" font-size="12" font-weight="400" fill="#263b38" text-anchor="start" xml:space="preserve">Local tools for fieldwork.</text>
+</svg>

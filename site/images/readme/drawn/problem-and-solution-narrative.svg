@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Problem-and-solution narrative README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#c5dcdb"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="25" y="50" font-family="Georgia,serif" font-size="15" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Three logs, one incident</text>
+<rect x="25" y="61" width="65" height="17" rx="2" fill="#263e57"/>
+<text x="32" y="73" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#fffdf5" text-anchor="start" xml:space="preserve">api.log</text>
+<path d="M90 69H102L122 92H135" fill="none" stroke="#263e57" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="25" y="85" width="65" height="17" rx="2" fill="#578071"/>
+<text x="32" y="97" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#fffdf5" text-anchor="start" xml:space="preserve">jobs.log</text>
+<path d="M90 93H102L122 92H135" fill="none" stroke="#578071" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="25" y="109" width="65" height="17" rx="2" fill="#92694f"/>
+<text x="32" y="121" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#fffdf5" text-anchor="start" xml:space="preserve">db.log</text>
+<path d="M90 117H102L122 92H135" fill="none" stroke="#92694f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="134" y="67" width="73" height="53" rx="3" fill="#d8e6d9"/>
+<text x="140" y="80" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">MERGED</text>
+<text x="140" y="96" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">14:25  OK</text>
+<text x="140" y="110" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#97503e" text-anchor="start" xml:space="preserve">14:26  ERR</text>
+<text x="25" y="146" font-family="Helvetica,Arial,sans-serif" font-size="10" font-weight="400" fill="#263b38" text-anchor="start" xml:space="preserve">Find the first error by timestamp.</text>
+</svg>

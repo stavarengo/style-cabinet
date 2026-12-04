@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Vinyl / Album Cover profile study</title>
+<rect x="0" y="0" width="240" height="170" fill="#cd926f" rx="0" stroke="none" stroke-width="1"/>
+<ellipse cx="150" cy="85" rx="63" ry="63" fill="#242326" stroke="none" stroke-width="1"/>
+<ellipse cx="150" cy="85" rx="24" ry="24" fill="none" stroke="#494347" stroke-width="0.6"/>
+<ellipse cx="150" cy="85" rx="27.6" ry="27.6" fill="none" stroke="#494347" stroke-width="0.6"/>
+<ellipse cx="150" cy="85" rx="31.2" ry="31.2" fill="none" stroke="#494347" stroke-width="0.6"/>
+<ellipse cx="150" cy="85" rx="34.8" ry="34.8" fill="none" stroke="#494347" stroke-width="0.6"/>
+<ellipse cx="150" cy="85" rx="38.4" ry="38.4" fill="none" stroke="#494347" stroke-width="0.6"/>
+<ellipse cx="150" cy="85" rx="42" ry="42" fill="none" stroke="#494347" stroke-width="0.6"/>
+<ellipse cx="150" cy="85" rx="45.6" ry="45.6" fill="none" stroke="#494347" stroke-width="0.6"/>
+<ellipse cx="150" cy="85" rx="49.2" ry="49.2" fill="none" stroke="#494347" stroke-width="0.6"/>
+<ellipse cx="150" cy="85" rx="52.8" ry="52.8" fill="none" stroke="#494347" stroke-width="0.6"/>
+<ellipse cx="150" cy="85" rx="56.4" ry="56.4" fill="none" stroke="#494347" stroke-width="0.6"/>
+<ellipse cx="150" cy="85" rx="18" ry="18" fill="#d98356" stroke="none" stroke-width="1"/>
+<ellipse cx="150" cy="85" rx="3" ry="3" fill="#ece2c0" stroke="none" stroke-width="1"/>
+<rect x="20" y="25" width="118" height="119" fill="#e7d6a5" rx="0" stroke="none" stroke-width="1"/>
+<path d="M23 111Q60 37 136 94" fill="none" stroke="#374b43" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M23 104Q60 32 136 86" fill="none" stroke="#b95741" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M23 97Q60 27 136 78" fill="none" stroke="#374b43" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M23 90Q60 22 136 70" fill="none" stroke="#b95741" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M23 83Q60 17 136 62" fill="none" stroke="#374b43" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M23 76Q60 12 136 54" fill="none" stroke="#b95741" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="26" y="46" fill="#172023" font-family="Arial" font-size="18" font-weight="750">Side A</text>
+<text x="28" y="133" fill="#172023" font-family="monospace" font-size="6.5" font-weight="650">ADA LIN / REPOSITORIES</text>
+</svg>

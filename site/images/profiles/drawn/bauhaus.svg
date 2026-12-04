@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Bauhaus profile study</title>
+<rect x="0" y="0" width="240" height="170" fill="#eae2ca" rx="0" stroke="none" stroke-width="1"/>
+<rect x="12" y="13" width="71" height="71" fill="#c74936" rx="0" stroke="none" stroke-width="1"/>
+<ellipse cx="83" cy="84" rx="35" ry="35" fill="#e4ad43" stroke="none" stroke-width="1"/>
+<path d="M84 12h72v72a72 72 0 0 1-72-72Z" fill="#254b66" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M13 120l37-36 35 36Z" fill="#172023" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="87" y="89" width="69" height="32" fill="#254b66" rx="0" stroke="none" stroke-width="1"/>
+<rect x="165" y="13" width="63" height="108" fill="#dbaf55" rx="0" stroke="none" stroke-width="1"/>
+<path d="M171 18L171 116" fill="none" stroke="#172023" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M182 18L182 116" fill="none" stroke="#172023" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M193 18L193 116" fill="none" stroke="#172023" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M204 18L204 116" fill="none" stroke="#172023" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M215 18L215 116" fill="none" stroke="#172023" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="12" y="148" fill="#172023" font-family="Arial" font-size="24" font-weight="750">Form works</text>
+<text x="164" y="147" fill="#172023" font-family="monospace" font-size="6.5" font-weight="650">ADA / ARCHIVE</text>
+</svg>

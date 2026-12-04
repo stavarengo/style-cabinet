@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Footnoted technical essay README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#cadbc3"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="25" y="52" font-family="Georgia,serif" font-size="19" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Why batch writes?</text>
+<text x="190" y="44" font-family="Helvetica,Arial,sans-serif" font-size="8" font-weight="400" fill="#497caf" text-anchor="start" xml:space="preserve">[1]</text>
+<text x="25" y="71" font-family="Georgia,serif" font-size="10" font-weight="400" fill="#263b38" text-anchor="start" xml:space="preserve">Small writes dominate the workload.</text>
+<rect x="26" y="88" width="4" height="19" rx="0" fill="#578071"/>
+<rect x="32" y="100" width="4" height="7" rx="0" fill="#578071"/>
+<rect x="38" y="97" width="4" height="10" rx="0" fill="#578071"/>
+<rect x="44" y="87" width="4" height="20" rx="0" fill="#578071"/>
+<rect x="50" y="94" width="4" height="13" rx="0" fill="#578071"/>
+<rect x="56" y="98" width="4" height="9" rx="0" fill="#578071"/>
+<rect x="62" y="90" width="4" height="17" rx="0" fill="#578071"/>
+<rect x="68" y="93" width="4" height="14" rx="0" fill="#578071"/>
+<path d="M80 95h19m-4 -4 5 4 -5 4" fill="none" stroke="#536762" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="112" y="90" width="54" height="14" rx="0" fill="#578071"/>
+<text x="172" y="100" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">batch</text>
+<path d="M25 119L210 119" fill="none" stroke="#b3c1b9" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="25" y="135" font-family="Georgia,serif" font-size="9" font-weight="400" fill="#263e57" text-anchor="start" xml:space="preserve">[1]  Test environment</text>
+<text x="25" y="147" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">Local SSD · 4 KiB blocks</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Hand-drawn profile study</title>
+<rect x="0" y="0" width="240" height="170" fill="#f8efda" rx="0" stroke="none" stroke-width="1"/>
+<path d="M25 42q40-5 85-2l1 48q-45-3-88 1Z" fill="none" stroke="#3a454a" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M30 46q35-2 73-3" fill="none" stroke="#b8b2a1" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="35" y="67" fill="#3a454a" font-family="Georgia" font-size="14" font-weight="500">idea.md</text>
+<path d="M111 64q32-17 55 7l-4-10m4 10-12-2" fill="none" stroke="#3a454a" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M158 88l17-18 36 32-16 19Z" fill="#e8ba70" stroke="#3a454a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M158 88l-5 20 17-9Z" fill="#dfb58f" stroke="#3a454a" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M158 107q-13 25-49 14t-72 7" fill="none" stroke="#3a454a" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="20" y="151" fill="#3a454a" font-family="monospace" font-size="6.5" font-weight="650">SKETCHBOOK / BUILD NOTES</text>
+</svg>

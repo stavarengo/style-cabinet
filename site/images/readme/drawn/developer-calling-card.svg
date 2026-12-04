@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Developer calling card README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#c5dcdb"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="23" y="38" width="190" height="106" rx="4" fill="#d8e6d9"/>
+<rect x="25" y="40" width="186" height="102" rx="4" fill="#fffdf5"/>
+<path d="M133 47q-17 18 2 28t0 26q-11 13 3 34" fill="none" stroke="#dbe5d8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M139 47q-17 18 2 28t0 26q-11 13 3 34" fill="none" stroke="#dbe5d8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M145 47q-17 18 2 28t0 26q-11 13 3 34" fill="none" stroke="#dbe5d8" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="173" cy="77" r="18" fill="#e4bc83"/>
+<path d="M155 76q-1 -24 22 -20 11 3 13 14l-13 -2 -15 12Z" fill="#263b38" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M148 113q6 -24 25 -24t25 24Z" fill="#578071" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="32" y="72" font-family="Georgia,serif" font-size="17" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Hi, I’m Sam.</text>
+<text x="32" y="91" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="400" fill="#263b38" text-anchor="start" xml:space="preserve">I build mapping tools.</text>
+<text x="32" y="122" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">Projects ↗</text>
+<text x="33" y="135" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">Get in touch ↗</text>
+</svg>

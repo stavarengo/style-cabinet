@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Neo-brutalism profile study</title>
+<rect x="0" y="0" width="240" height="170" fill="#fed541" rx="0" stroke="none" stroke-width="1"/>
+<rect x="21" y="27" width="191" height="111" fill="#14141b" rx="0" stroke="none" stroke-width="1"/>
+<rect x="15" y="21" width="191" height="111" fill="#b5a4ff" rx="0" stroke="#14141b" stroke-width="3"/>
+<text x="24" y="62" fill="#14141b" font-family="Arial" font-size="39" font-weight="750">SHIP</text>
+<text x="24" y="99" fill="#14141b" font-family="Arial" font-size="40" font-weight="750">IT!</text>
+<path d="M146 39l7 14 15-6-4 17 18 2-14 11 8 15-17-4-7 16-6-17-17 4 9-16-13-9 17-3Z" fill="#ff754d" stroke="#14141b" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="115" y="119" width="108" height="30" fill="#14141b" rx="0" stroke="none" stroke-width="1"/>
+<rect x="110" y="114" width="108" height="30" fill="#fcfff3" rx="0" stroke="#14141b" stroke-width="2"/>
+<text x="120" y="134" fill="#14141b" font-family="Arial" font-size="12" font-weight="750">FORK THIS ↗</text>
+</svg>

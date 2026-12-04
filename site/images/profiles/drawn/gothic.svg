@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Gothic profile study</title>
+<rect x="0" y="0" width="240" height="170" fill="#23212c" rx="0" stroke="none" stroke-width="1"/>
+<path d="M51 127V72q0-24 35-50 35 26 35 50v55Z" fill="#533e55" stroke="#918299" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M58 120V75q0-22 28-43 28 21 28 43v45Z" fill="#654455" stroke="#b99ba1" stroke-width="0.9" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="86" cy="65" rx="16" ry="16" fill="#373041" stroke="#b294a5" stroke-width="1"/>
+<g transform="rotate(0 86 65)">
+<ellipse cx="86" cy="58" rx="4" ry="8" fill="#9c677a" stroke="#918299" stroke-width="0.7"/>
+</g>
+<g transform="rotate(60 86 65)">
+<ellipse cx="86" cy="58" rx="4" ry="8" fill="#9c677a" stroke="#918299" stroke-width="0.7"/>
+</g>
+<g transform="rotate(120 86 65)">
+<ellipse cx="86" cy="58" rx="4" ry="8" fill="#9c677a" stroke="#918299" stroke-width="0.7"/>
+</g>
+<g transform="rotate(180 86 65)">
+<ellipse cx="86" cy="58" rx="4" ry="8" fill="#9c677a" stroke="#918299" stroke-width="0.7"/>
+</g>
+<g transform="rotate(240 86 65)">
+<ellipse cx="86" cy="58" rx="4" ry="8" fill="#9c677a" stroke="#918299" stroke-width="0.7"/>
+</g>
+<g transform="rotate(300 86 65)">
+<ellipse cx="86" cy="58" rx="4" ry="8" fill="#9c677a" stroke="#918299" stroke-width="0.7"/>
+</g>
+<path d="M64 120V91l9-13 9 13v29Zm26 0V91l9-13 9 13v29Z" fill="#837287" stroke="#918299" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="137" y="72" fill="#d6c6d1" font-family="Georgia" font-size="19" font-weight="500">Night</text>
+<text x="138" y="94" fill="#d6c6d1" font-family="Georgia" font-size="17" font-weight="500">archive</text>
+<text x="48" y="147" fill="#b6a2b3" font-family="monospace" font-size="6.5" font-weight="650">ADA / COLLECTED SOURCES</text>
+</svg>

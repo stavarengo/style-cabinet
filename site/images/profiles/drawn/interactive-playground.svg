@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Interactive Playground profile study</title>
+<rect x="0" y="0" width="240" height="170" fill="#f7d99a" rx="0" stroke="none" stroke-width="1"/>
+<rect x="14" y="18" width="119" height="133" fill="#3d6874" rx="8" stroke="none" stroke-width="1"/>
+<ellipse cx="26" cy="37" rx="6.6" ry="6.6" fill="#284a57" stroke="none" stroke-width="1"/>
+<ellipse cx="26" cy="55" rx="6.6" ry="6.6" fill="#284a57" stroke="none" stroke-width="1"/>
+<ellipse cx="26" cy="73" rx="6.6" ry="6.6" fill="#284a57" stroke="none" stroke-width="1"/>
+<ellipse cx="26" cy="91" rx="6.6" ry="6.6" fill="#284a57" stroke="none" stroke-width="1"/>
+<ellipse cx="26" cy="109" rx="6.6" ry="6.6" fill="#284a57" stroke="none" stroke-width="1"/>
+<ellipse cx="26" cy="127" rx="6.6" ry="6.6" fill="#e58e6d" stroke="none" stroke-width="1"/>
+<ellipse cx="44" cy="37" rx="6.6" ry="6.6" fill="#284a57" stroke="none" stroke-width="1"/>
+<ellipse cx="44" cy="55" rx="6.6" ry="6.6" fill="#284a57" stroke="none" stroke-width="1"/>
+<ellipse cx="44" cy="73" rx="6.6" ry="6.6" fill="#284a57" stroke="none" stroke-width="1"/>
+<ellipse cx="44" cy="91" rx="6.6" ry="6.6" fill="#e58e6d" stroke="none" stroke-width="1"/>
+<ellipse cx="44" cy="109" rx="6.6" ry="6.6" fill="#e58e6d" stroke="none" stroke-width="1"/>
+<ellipse cx="44" cy="127" rx="6.6" ry="6.6" fill="#f1cf75" stroke="none" stroke-width="1"/>
+<ellipse cx="62" cy="37" rx="6.6" ry="6.6" fill="#284a57" stroke="none" stroke-width="1"/>
+<ellipse cx="62" cy="55" rx="6.6" ry="6.6" fill="#284a57" stroke="none" stroke-width="1"/>
+<ellipse cx="62" cy="73" rx="6.6" ry="6.6" fill="#284a57" stroke="none" stroke-width="1"/>
+<ellipse cx="62" cy="91" rx="6.6" ry="6.6" fill="#284a57" stroke="none" stroke-width="1"/>
+<ellipse cx="62" cy="109" rx="6.6" ry="6.6" fill="#284a57" stroke="none" stroke-width="1"/>
+<ellipse cx="62" cy="127" rx="6.6" ry="6.6" fill="#e58e6d" stroke="none" stroke-width="1"/>
+<ellipse cx="80" cy="37" rx="6.6" ry="6.6" fill="#284a57" stroke="none" stroke-width="1"/>
+<ellipse cx="80" cy="55" rx="6.6" ry="6.6" fill="#284a57" stroke="none" stroke-width="1"/>
+<ellipse cx="80" cy="73" rx="6.6" ry="6.6" fill="#284a57" stroke="none" stroke-width="1"/>
+<ellipse cx="80" cy="91" rx="6.6" ry="6.6" fill="#f1cf75" stroke="none" stroke-width="1"/>
+<ellipse cx="80" cy="109" rx="6.6" ry="6.6" fill="#e58e6d" stroke="none" stroke-width="1"/>
+<ellipse cx="80" cy="127" rx="6.6" ry="6.6" fill="#e58e6d" stroke="none" stroke-width="1"/>
+<ellipse cx="98" cy="37" rx="6.6" ry="6.6" fill="#284a57" stroke="none" stroke-width="1"/>
+<ellipse cx="98" cy="55" rx="6.6" ry="6.6" fill="#284a57" stroke="none" stroke-width="1"/>
+<ellipse cx="98" cy="73" rx="6.6" ry="6.6" fill="#284a57" stroke="none" stroke-width="1"/>
+<ellipse cx="98" cy="91" rx="6.6" ry="6.6" fill="#284a57" stroke="none" stroke-width="1"/>
+<ellipse cx="98" cy="109" rx="6.6" ry="6.6" fill="#284a57" stroke="none" stroke-width="1"/>
+<ellipse cx="98" cy="127" rx="6.6" ry="6.6" fill="#f1cf75" stroke="none" stroke-width="1"/>
+<ellipse cx="116" cy="37" rx="6.6" ry="6.6" fill="#284a57" stroke="none" stroke-width="1"/>
+<ellipse cx="116" cy="55" rx="6.6" ry="6.6" fill="#284a57" stroke="none" stroke-width="1"/>
+<ellipse cx="116" cy="73" rx="6.6" ry="6.6" fill="#284a57" stroke="none" stroke-width="1"/>
+<ellipse cx="116" cy="91" rx="6.6" ry="6.6" fill="#e58e6d" stroke="none" stroke-width="1"/>
+<ellipse cx="116" cy="109" rx="6.6" ry="6.6" fill="#f1cf75" stroke="none" stroke-width="1"/>
+<ellipse cx="116" cy="127" rx="6.6" ry="6.6" fill="#e58e6d" stroke="none" stroke-width="1"/>
+<text x="144" y="54" fill="#172023" font-family="Arial" font-size="19" font-weight="750">Your</text>
+<text x="144" y="76" fill="#172023" font-family="Arial" font-size="19" font-weight="750">move.</text>
+<text x="146" y="98" fill="#172023" font-family="monospace" font-size="6.5" font-weight="650">DROP A DISC</text>
+<path d="M152 114h46l-12-8m12 8-12 8" fill="none" stroke="#172023" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="146" y="145" fill="#172023" font-family="monospace" font-size="6.5" font-weight="650">ISSUE #42</text>
+</svg>

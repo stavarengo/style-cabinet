@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Build-it-yourself tutorial index README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#e8c9c4"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="25" y="52" font-family="Georgia,serif" font-size="17" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Build a tiny database</text>
+<path d="M25 68l8 -4 9 4 -9 4Z" fill="#578071" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M25 70l8 4 9 -4v6l-9 4 -8 -4Z" fill="#263b38" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="50" y="76" font-family="Helvetica,Arial,sans-serif" font-size="10" font-weight="400" fill="#263b38" text-anchor="start" xml:space="preserve">Write a storage engine</text>
+<rect x="163" y="64" width="48" height="16" rx="3" fill="#d8e6d9"/>
+<text x="187.0" y="75" font-family="Helvetica,Arial,sans-serif" font-size="8" font-weight="650" fill="#263b38" text-anchor="middle" xml:space="preserve">Go</text>
+<path d="M25 95l8 -4 9 4 -9 4Z" fill="#578071" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M25 97l8 4 9 -4v6l-9 4 -8 -4Z" fill="#263b38" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="50" y="103" font-family="Helvetica,Arial,sans-serif" font-size="10" font-weight="400" fill="#263b38" text-anchor="start" xml:space="preserve">Parse a query</text>
+<rect x="163" y="91" width="48" height="16" rx="3" fill="#d8e6d9"/>
+<text x="187.0" y="102" font-family="Helvetica,Arial,sans-serif" font-size="8" font-weight="650" fill="#263b38" text-anchor="middle" xml:space="preserve">Rust</text>
+<path d="M25 122l8 -4 9 4 -9 4Z" fill="#578071" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M25 124l8 4 9 -4v6l-9 4 -8 -4Z" fill="#263b38" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="50" y="130" font-family="Helvetica,Arial,sans-serif" font-size="10" font-weight="400" fill="#263b38" text-anchor="start" xml:space="preserve">Build an index</text>
+<rect x="163" y="118" width="48" height="16" rx="3" fill="#d8e6d9"/>
+<text x="187.0" y="129" font-family="Helvetica,Arial,sans-serif" font-size="8" font-weight="650" fill="#263b38" text-anchor="middle" xml:space="preserve">Python</text>
+</svg>

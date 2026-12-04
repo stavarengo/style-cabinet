@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Operator&#x27;s field manual README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#d0d8e5"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="25" y="52" font-family="Georgia,serif" font-size="19" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Operator’s manual</text>
+<rect x="25" y="61" width="35" height="80" rx="2" fill="#263b38"/>
+<text x="35" y="81" font-family="Menlo,monospace" font-size="12" font-weight="400" fill="#e8b65f" text-anchor="start" xml:space="preserve">01</text>
+<text x="69" y="77" font-family="Georgia,serif" font-size="12" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Inspect a service</text>
+<text x="69" y="92" font-family="Menlo,monospace" font-size="8" font-weight="400" fill="#263b38" text-anchor="start" xml:space="preserve">$ systemctl status tide</text>
+<text x="35" y="121" font-family="Menlo,monospace" font-size="12" font-weight="400" fill="#e8b65f" text-anchor="start" xml:space="preserve">02</text>
+<text x="69" y="117" font-family="Georgia,serif" font-size="12" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Follow the log</text>
+<text x="69" y="132" font-family="Menlo,monospace" font-size="8" font-weight="400" fill="#263b38" text-anchor="start" xml:space="preserve">$ journalctl -u tide -f</text>
+</svg>

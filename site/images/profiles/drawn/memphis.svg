@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Memphis profile study</title>
+<rect x="0" y="0" width="240" height="170" fill="#f0cbb6" rx="0" stroke="none" stroke-width="1"/>
+<path d="M27 32l48-9-15 44Z" fill="#48a59a" stroke="#172023" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="191" cy="44" rx="24" ry="24" fill="#ec9aa7" stroke="#172023" stroke-width="2"/>
+<path d="M173 47L186 60" fill="none" stroke="#172023" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M179 44L191 56" fill="none" stroke="#172023" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M185 41L196 52" fill="none" stroke="#172023" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M191 38L201 48" fill="none" stroke="#172023" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M197 35L206 44" fill="none" stroke="#172023" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M13 134l13-9 10 11 13-9 12 12 12-9" fill="none" stroke="#46628b" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<g transform="rotate(-5 120 90)">
+<rect x="48" y="64" width="146" height="49" fill="#f0b857" rx="0" stroke="#172023" stroke-width="2"/>
+<text x="57" y="95" fill="#172023" font-family="Arial" font-size="21" font-weight="750">Play / Build</text>
+</g>
+<ellipse cx="146" cy="130" rx="1.6" ry="1.6" fill="#172023" stroke="none" stroke-width="1"/>
+<ellipse cx="155" cy="130" rx="1.6" ry="1.6" fill="#172023" stroke="none" stroke-width="1"/>
+<ellipse cx="164" cy="130" rx="1.6" ry="1.6" fill="#172023" stroke="none" stroke-width="1"/>
+<ellipse cx="173" cy="130" rx="1.6" ry="1.6" fill="#172023" stroke="none" stroke-width="1"/>
+<ellipse cx="182" cy="130" rx="1.6" ry="1.6" fill="#172023" stroke="none" stroke-width="1"/>
+<ellipse cx="191" cy="130" rx="1.6" ry="1.6" fill="#172023" stroke="none" stroke-width="1"/>
+<ellipse cx="200" cy="130" rx="1.6" ry="1.6" fill="#172023" stroke="none" stroke-width="1"/>
+<ellipse cx="146" cy="137" rx="1.6" ry="1.6" fill="#172023" stroke="none" stroke-width="1"/>
+<ellipse cx="155" cy="137" rx="1.6" ry="1.6" fill="#172023" stroke="none" stroke-width="1"/>
+<ellipse cx="164" cy="137" rx="1.6" ry="1.6" fill="#172023" stroke="none" stroke-width="1"/>
+<ellipse cx="173" cy="137" rx="1.6" ry="1.6" fill="#172023" stroke="none" stroke-width="1"/>
+<ellipse cx="182" cy="137" rx="1.6" ry="1.6" fill="#172023" stroke="none" stroke-width="1"/>
+<ellipse cx="191" cy="137" rx="1.6" ry="1.6" fill="#172023" stroke="none" stroke-width="1"/>
+<ellipse cx="200" cy="137" rx="1.6" ry="1.6" fill="#172023" stroke="none" stroke-width="1"/>
+<ellipse cx="146" cy="144" rx="1.6" ry="1.6" fill="#172023" stroke="none" stroke-width="1"/>
+<ellipse cx="155" cy="144" rx="1.6" ry="1.6" fill="#172023" stroke="none" stroke-width="1"/>
+<ellipse cx="164" cy="144" rx="1.6" ry="1.6" fill="#172023" stroke="none" stroke-width="1"/>
+<ellipse cx="173" cy="144" rx="1.6" ry="1.6" fill="#172023" stroke="none" stroke-width="1"/>
+<ellipse cx="182" cy="144" rx="1.6" ry="1.6" fill="#172023" stroke="none" stroke-width="1"/>
+<ellipse cx="191" cy="144" rx="1.6" ry="1.6" fill="#172023" stroke="none" stroke-width="1"/>
+<ellipse cx="200" cy="144" rx="1.6" ry="1.6" fill="#172023" stroke="none" stroke-width="1"/>
+<text x="14" y="155" fill="#172023" font-family="monospace" font-size="6.5" font-weight="650">ADA / CREATIVE CODE</text>
+</svg>

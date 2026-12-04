@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Cartoon / Illustrated profile study</title>
+<rect x="0" y="0" width="240" height="170" fill="#f4dfb6" rx="0" stroke="none" stroke-width="1"/>
+<path d="M61 84q-9-19 4-33-2-29 24-19 23-20 40 1 32-1 29 21 17 18-2 34-7 32-48 31-37 0-47-35Z" fill="#d5835e" stroke="#393d44" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="106" cy="77" rx="32" ry="28" fill="#f9d1a1" stroke="#393d44" stroke-width="1.5"/>
+<ellipse cx="93" cy="74" rx="7" ry="7" fill="none" stroke="#393d44" stroke-width="2"/>
+<ellipse cx="93" cy="74" rx="2" ry="2" fill="#393d44" stroke="none" stroke-width="1"/>
+<ellipse cx="117" cy="74" rx="7" ry="7" fill="none" stroke="#393d44" stroke-width="2"/>
+<ellipse cx="117" cy="74" rx="2" ry="2" fill="#393d44" stroke="none" stroke-width="1"/>
+<path d="M100 74L110 74" fill="none" stroke="#393d44" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M98 88q8 8 16-1" fill="none" stroke="#393d44" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M47 140q8-30 34-32h52q26 2 34 32Z" fill="#5b948b" stroke="#393d44" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M100 108h72l-13 34H89Z" fill="#606d79" stroke="#393d44" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M129 120q0 5 5 5q-5 0 -5 5q0 -5 -5 -5q5 0 5 -5Z" fill="#fffbef" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M159 35q0-12 15-12h34q14 0 14 14t-15 13h-26l-15 10 3-11q-10-3-10-14Z" fill="#fffbef" stroke="#393d44" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="172" y="42" fill="#393d44" font-family="Arial" font-size="15" font-weight="750">hi!</text>
+<text x="15" y="159" fill="#393d44" font-family="monospace" font-size="6.5" font-weight="650">ADA / AT THE WORKBENCH</text>
+</svg>

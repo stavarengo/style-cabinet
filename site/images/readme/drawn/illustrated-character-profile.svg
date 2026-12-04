@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Illustrated character profile README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#e8c9c4"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="22" y="35" width="192" height="88" rx="0" fill="#27324e"/>
+<circle cx="181" cy="57" r="13" fill="#f1d49e"/>
+<circle cx="186" cy="52" r="12" fill="#27324e"/>
+<circle cx="37" cy="49" r="1" fill="#fffdf5"/>
+<circle cx="72" cy="42" r="1" fill="#fffdf5"/>
+<circle cx="160" cy="80" r="1" fill="#fffdf5"/>
+<circle cx="196" cy="40" r="1" fill="#fffdf5"/>
+<circle cx="51" cy="62" r="1" fill="#fffdf5"/>
+<circle cx="140" cy="51" r="1" fill="#fffdf5"/>
+<path d="M22 111l31 -22 27 9 31 -22 38 29 24 -14 41 16v16H22Z" fill="#475677" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M75 123q4 -31 26 -41 -11 -34 12 -38 22 -4 29 20l-4 23q18 17 20 36Z" fill="#b28ca7" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M101 68q18 -9 23 -16l15 19 -4 12 -12 7 -16 -8Z" fill="#edc4ae" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M103 89l20 9 16 -11 14 35H81Z" fill="#567f89" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M112 72L117 73" fill="none" stroke="#263b38" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M126 72L131 70" fill="none" stroke="#263b38" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="25" y="143" font-family="Georgia,serif" font-size="17" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Night shift</text>
+<text x="124" y="142" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">CODE / ART / NOTES</text>
+</svg>

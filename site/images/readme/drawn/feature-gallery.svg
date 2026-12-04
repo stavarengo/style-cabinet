@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Feature gallery README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#e9d8b8"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="25" y="52" font-family="Georgia,serif" font-size="19" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Explore the tools</text>
+<rect x="25" y="62" width="86" height="67" rx="0" fill="#d8e6d9"/>
+<path d="M25 129l30.959999999999997 -46.9 13.76 16.08 12.040000000000001 -23.45 29.240000000000002 54.27Z" fill="#578071" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="44.78" cy="78.08" r="6.029999999999999" fill="#578071"/>
+<path d="M29 117l18 -15 12 3 16 -16 11 2 17 -18" fill="none" stroke="#e8b65f" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="26" y="142" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">MAP VIEW</text>
+<rect x="119" y="62" width="89" height="36" rx="0" fill="#e0e9ed"/>
+<text x="123" y="74" font-family="Helvetica,Arial,sans-serif" font-size="8" font-weight="400" fill="#263b38" text-anchor="start" xml:space="preserve">History</text>
+<rect x="125" y="88" width="6" height="4" rx="0" fill="#578071"/>
+<rect x="133" y="85" width="6" height="7" rx="0" fill="#578071"/>
+<rect x="141" y="83" width="6" height="9" rx="0" fill="#578071"/>
+<rect x="149" y="81" width="6" height="11" rx="0" fill="#578071"/>
+<rect x="157" y="84" width="6" height="8" rx="0" fill="#578071"/>
+<rect x="165" y="78" width="6" height="14" rx="0" fill="#578071"/>
+<rect x="173" y="82" width="6" height="10" rx="0" fill="#578071"/>
+<rect x="181" y="87" width="6" height="5" rx="0" fill="#578071"/>
+<rect x="189" y="83" width="6" height="9" rx="0" fill="#578071"/>
+<rect x="119" y="104" width="89" height="36" rx="0" fill="#e0e9ed"/>
+<text x="123" y="116" font-family="Helvetica,Arial,sans-serif" font-size="8" font-weight="400" fill="#263b38" text-anchor="start" xml:space="preserve">Compare</text>
+<path d="M125.0 129.0 L126.5 129.9 L128.0 130.8 L129.6 131.7 L131.1 132.4 L132.6 132.9 L134.1 133.3 L135.6 133.6 L137.2 133.6 L138.7 133.5 L140.2 133.2 L141.7 132.7 L143.2 132.1 L144.8 131.5 L146.3 130.8 L147.8 130.1 L149.3 129.4 L150.8 128.7 L152.4 128.1 L153.9 127.7 L155.4 127.3 L156.9 127.1 L158.4 127.0 L160.0 127.1 L161.5 127.2 L163.0 127.4 L164.5 127.7 L166.0 128.0 L167.6 128.3 L169.1 128.6 L170.6 128.8 L172.1 129.0 L173.6 129.0 L175.2 129.0 L176.7 128.9 L178.2 128.7 L179.7 128.4 L181.2 128.1 L182.8 127.7 L184.3 127.3 L185.8 127.0 L187.3 126.7 L188.8 126.5 L190.4 126.4 L191.9 126.4 L193.4 126.6 L194.9 126.9 L196.4 127.3 L198.0 127.9 L199.5 128.6 L201.0 129.3" fill="none" stroke="#497caf" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M125.0 131.0 L126.2 131.6 L127.5 132.1 L128.7 132.6 L130.0 133.0 L131.2 133.4 L132.4 133.6 L133.7 133.7 L134.9 133.8 L136.2 133.7 L137.4 133.5 L138.6 133.2 L139.9 132.9 L141.1 132.5 L142.4 132.1 L143.6 131.6 L144.8 131.2 L146.1 130.8 L147.3 130.5 L148.6 130.2 L149.8 130.0 L151.0 129.9 L152.3 129.8 L153.5 129.8 L154.8 129.9 L156.0 130.1 L157.2 130.2 L158.5 130.4 L159.7 130.6 L161.0 130.7 L162.2 130.9 L163.4 131.0 L164.7 131.0 L165.9 131.0 L167.2 130.9 L168.4 130.8 L169.6 130.6 L170.9 130.4 L172.1 130.2 L173.4 130.0 L174.6 129.8 L175.8 129.6 L177.1 129.5 L178.3 129.4 L179.6 129.5 L180.8 129.6 L182.0 129.7 L183.3 130.0 L184.5 130.3 L185.8 130.7 L187.0 131.2" fill="none" stroke="#578071" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

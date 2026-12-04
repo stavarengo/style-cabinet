@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Arcade / Pac-Man profile study</title>
+<rect x="0" y="0" width="240" height="170" fill="#101426" rx="0" stroke="none" stroke-width="1"/>
+<rect x="12" y="23" width="216" height="119" fill="none" rx="8" stroke="#456dd6" stroke-width="2"/>
+<path d="M17 46h36v22h32V46h29" fill="none" stroke="#456dd6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M134 45h39v24h32V48h16" fill="none" stroke="#456dd6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M17 88h38v25H33" fill="none" stroke="#456dd6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M76 134V99h34v23h25" fill="none" stroke="#456dd6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M159 130v-26h53" fill="none" stroke="#456dd6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M109 64h36v22h-36Z" fill="none" stroke="#456dd6" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="26" cy="81" rx="1.8" ry="1.8" fill="#f3dfaa" stroke="none" stroke-width="1"/>
+<ellipse cx="40" cy="81" rx="1.8" ry="1.8" fill="#f3dfaa" stroke="none" stroke-width="1"/>
+<ellipse cx="54" cy="81" rx="1.8" ry="1.8" fill="#f3dfaa" stroke="none" stroke-width="1"/>
+<ellipse cx="68" cy="81" rx="1.8" ry="1.8" fill="#f3dfaa" stroke="none" stroke-width="1"/>
+<ellipse cx="82" cy="81" rx="1.8" ry="1.8" fill="#f3dfaa" stroke="none" stroke-width="1"/>
+<ellipse cx="96" cy="81" rx="1.8" ry="1.8" fill="#f3dfaa" stroke="none" stroke-width="1"/>
+<ellipse cx="110" cy="81" rx="1.8" ry="1.8" fill="#f3dfaa" stroke="none" stroke-width="1"/>
+<ellipse cx="124" cy="81" rx="1.8" ry="1.8" fill="#f3dfaa" stroke="none" stroke-width="1"/>
+<ellipse cx="138" cy="81" rx="1.8" ry="1.8" fill="#f3dfaa" stroke="none" stroke-width="1"/>
+<ellipse cx="152" cy="81" rx="1.8" ry="1.8" fill="#f3dfaa" stroke="none" stroke-width="1"/>
+<ellipse cx="166" cy="81" rx="1.8" ry="1.8" fill="#f3dfaa" stroke="none" stroke-width="1"/>
+<ellipse cx="180" cy="81" rx="1.8" ry="1.8" fill="#f3dfaa" stroke="none" stroke-width="1"/>
+<ellipse cx="194" cy="81" rx="1.8" ry="1.8" fill="#f3dfaa" stroke="none" stroke-width="1"/>
+<ellipse cx="208" cy="81" rx="1.8" ry="1.8" fill="#f3dfaa" stroke="none" stroke-width="1"/>
+<g fill="#78dbc3">
+  <path d="M74 75h10l4 4h8v4h-8l-4 4H74l3-6Z"/>
+  <rect x="79" y="78" width="5" height="3" fill="#204b5a"/>
+</g>
+<path d="M156 80l8-8 8 8-8 8Z" fill="#f1a37c"/>
+<path d="M161 80l3-3 3 3-3 3Z" fill="#673f68"/>
+<text x="14" y="15" fill="#fffbef" font-family="monospace" font-size="6.5" font-weight="650">1UP  004820</text>
+<text x="151" y="157" fill="#fffbef" font-family="monospace" font-size="6.5" font-weight="650">COMMIT MAZE</text>
+</svg>

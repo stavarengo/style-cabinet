@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Skill catalog README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#cadbc3"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="11" y="8" width="214" height="4" rx="0" fill="#578071"/>
+<text x="25" y="52" font-family="Georgia,serif" font-size="19" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Field kit</text>
+<rect x="25" y="60" width="185" height="16" rx="3" fill="#263b38"/>
+<text x="117.5" y="71" font-family="Helvetica,Arial,sans-serif" font-size="8" font-weight="650" fill="#fffdf5" text-anchor="middle" xml:space="preserve">$ npx skills add org/field-kit</text>
+<rect x="25" y="82" width="8" height="9" rx="0" fill="#d8e6d9"/>
+<path d="M27 85L31 85" fill="none" stroke="#578071" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="39" y="89" font-family="Helvetica,Arial,sans-serif" font-size="10" font-weight="400" fill="#263b38" text-anchor="start" xml:space="preserve">Review UI</text>
+<text x="144" y="89" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">interface</text>
+<path d="M25 94L210 94" fill="none" stroke="#b3c1b9" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="25" y="103" width="8" height="9" rx="0" fill="#d8e6d9"/>
+<path d="M27 106L31 106" fill="none" stroke="#578071" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="39" y="110" font-family="Helvetica,Arial,sans-serif" font-size="10" font-weight="400" fill="#263b38" text-anchor="start" xml:space="preserve">Audit docs</text>
+<text x="144" y="110" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">writing</text>
+<path d="M25 115L210 115" fill="none" stroke="#b3c1b9" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="25" y="124" width="8" height="9" rx="0" fill="#d8e6d9"/>
+<path d="M27 127L31 127" fill="none" stroke="#578071" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="39" y="131" font-family="Helvetica,Arial,sans-serif" font-size="10" font-weight="400" fill="#263b38" text-anchor="start" xml:space="preserve">Check forms</text>
+<text x="144" y="131" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">validation</text>
+<path d="M25 136L210 136" fill="none" stroke="#b3c1b9" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

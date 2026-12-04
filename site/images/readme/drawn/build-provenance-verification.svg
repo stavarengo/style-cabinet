@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Build provenance verification README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#e8c9c4"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="25" y="52" font-family="Georgia,serif" font-size="19" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Verify the release</text>
+<rect x="25" y="64" width="133" height="63" rx="4" fill="#263b38"/>
+<text x="32" y="81" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#d8e6d9" text-anchor="start" xml:space="preserve">$ gh attestation</text>
+<text x="32" y="94" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#fffdf5" text-anchor="start" xml:space="preserve">  verify ./fieldkit</text>
+<text x="32" y="111" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#e8b65f" text-anchor="start" xml:space="preserve">✓ verified</text>
+<path d="M183 65l21 8v20q-2 17 -21 27 -19 -10 -21 -27V73Z" fill="#578071" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M172 91l8 8 15 -18" fill="none" stroke="#fffdf5" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="25" y="144" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">fieldkit.tar.gz  ·  SHA-256</text>
+</svg>

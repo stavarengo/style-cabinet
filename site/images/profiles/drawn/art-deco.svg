@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Art Deco profile study</title>
+<rect x="0" y="0" width="240" height="170" fill="#18312f" rx="0" stroke="none" stroke-width="1"/>
+<rect x="8" y="8" width="224" height="154" fill="none" rx="0" stroke="#d8b775" stroke-width="0.8"/>
+<path d="M120 98L57.46 68.84" fill="none" stroke="#d8b775" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M120 98L65.63 55.52" fill="none" stroke="#d8b775" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M120 98L76.58 44.38" fill="none" stroke="#d8b775" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M120 98L89.75 35.98" fill="none" stroke="#d8b775" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M120 98L104.48 30.77" fill="none" stroke="#d8b775" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M120 98L120 29" fill="none" stroke="#d8b775" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M120 98L135.52 30.77" fill="none" stroke="#d8b775" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M120 98L150.25 35.98" fill="none" stroke="#d8b775" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M120 98L163.42 44.38" fill="none" stroke="#d8b775" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M120 98L174.37 55.52" fill="none" stroke="#d8b775" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M120 98L182.54 68.84" fill="none" stroke="#d8b775" stroke-width="1.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M47 99h25V86h17V73h62v13h17v13h25" fill="none" stroke="#d8b775" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M48 113h144l-9 18H57Z" fill="#294440" stroke="#d8b775" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="71" y="126" fill="#f4ddb0" font-family="Georgia" font-size="14" font-weight="500">Atelier Ada</text>
+<text x="78" y="147" fill="#d8b775" font-family="monospace" font-size="6.5" font-weight="650">CODE COLLECTION</text>
+</svg>

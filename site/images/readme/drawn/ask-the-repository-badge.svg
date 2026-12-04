@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Ask-the-repository badge README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#e9d8b8"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="25" y="52" font-family="Georgia,serif" font-size="19" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Harbor</text>
+<rect x="128" y="36" width="82" height="16" rx="3" fill="#263e57"/>
+<text x="169.0" y="47" font-family="Helvetica,Arial,sans-serif" font-size="8" font-weight="650" fill="#fffdf5" text-anchor="middle" xml:space="preserve">✦  Ask DeepWiki</text>
+<path d="M42 80H81M81 80V98H138M81 80V67H138" fill="none" stroke="#578071" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="42" cy="80" r="5" fill="#578071"/>
+<circle cx="81" cy="80" r="5" fill="#578071"/>
+<circle cx="138" cy="98" r="5" fill="#578071"/>
+<circle cx="138" cy="67" r="5" fill="#578071"/>
+<rect x="25" y="115" width="184" height="26" rx="12" fill="#e5e9f3"/>
+<text x="36" y="131" font-family="Helvetica,Arial,sans-serif" font-size="10" font-weight="400" fill="#263e57" text-anchor="start" xml:space="preserve">How are jobs retried?</text>
+<text x="194" y="131" font-family="Helvetica,Arial,sans-serif" font-size="12" font-weight="400" fill="#497caf" text-anchor="start" xml:space="preserve">↗</text>
+</svg>

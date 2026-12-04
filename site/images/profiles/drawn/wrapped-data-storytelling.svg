@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Wrapped / Data Storytelling profile study</title>
+<rect x="0" y="0" width="240" height="170" fill="#ee623f" rx="0" stroke="none" stroke-width="1"/>
+<path d="M115 -5q-52 82 22 104t14 84" fill="none" stroke="#471c5a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M125 -5q-52 82 22 104t14 84" fill="none" stroke="#ffbb7a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M135 -5q-52 82 22 104t14 84" fill="none" stroke="#471c5a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M145 -5q-52 82 22 104t14 84" fill="none" stroke="#ffbb7a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M155 -5q-52 82 22 104t14 84" fill="none" stroke="#471c5a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M165 -5q-52 82 22 104t14 84" fill="none" stroke="#ffbb7a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M175 -5q-52 82 22 104t14 84" fill="none" stroke="#471c5a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M185 -5q-52 82 22 104t14 84" fill="none" stroke="#ffbb7a" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="13" y="20" fill="#471c5a" font-family="monospace" font-size="6.5" font-weight="650">YOUR YEAR IN CODE</text>
+<text x="9" y="86" fill="#fff5b9" font-family="Arial" font-size="48" font-weight="750">842</text>
+<text x="14" y="108" fill="#471c5a" font-family="Arial" font-size="18" font-weight="750">commits</text>
+<text x="14" y="150" fill="#471c5a" font-family="monospace" font-size="6.5" font-weight="650">2026 / WRAPPED</text>
+</svg>

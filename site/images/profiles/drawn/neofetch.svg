@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Neofetch profile study</title>
+<rect x="0" y="0" width="240" height="170" fill="#252a36" rx="0" stroke="none" stroke-width="1"/>
+<rect x="12" y="21" width="216" height="128" fill="#171c27" rx="6" stroke="none" stroke-width="1"/>
+<rect x="12" y="21" width="216" height="16" fill="#384051" rx="5" stroke="none" stroke-width="1"/>
+<text x="24" y="32" fill="#fffbef" font-family="monospace" font-size="6.5" font-weight="650">ada@forge: ~</text>
+<rect x="63" y="47" width="4" height="4" fill="#83d4db" rx="0" stroke="none" stroke-width="1"/>
+<rect x="59.4" y="54" width="11.2" height="4" fill="#83d4db" rx="0" stroke="none" stroke-width="1"/>
+<rect x="55.8" y="61" width="18.4" height="4" fill="#83d4db" rx="0" stroke="none" stroke-width="1"/>
+<rect x="52.2" y="68" width="25.6" height="4" fill="#83d4db" rx="0" stroke="none" stroke-width="1"/>
+<rect x="48.6" y="75" width="32.8" height="4" fill="#83d4db" rx="0" stroke="none" stroke-width="1"/>
+<rect x="45" y="82" width="40" height="4" fill="#83d4db" rx="0" stroke="none" stroke-width="1"/>
+<rect x="41.4" y="89" width="47.2" height="4" fill="#83d4db" rx="0" stroke="none" stroke-width="1"/>
+<rect x="37.8" y="96" width="54.4" height="4" fill="#83d4db" rx="0" stroke="none" stroke-width="1"/>
+<rect x="34.2" y="103" width="61.6" height="4" fill="#83d4db" rx="0" stroke="none" stroke-width="1"/>
+<rect x="30.6" y="110" width="68.8" height="4" fill="#83d4db" rx="0" stroke="none" stroke-width="1"/>
+<path d="M49 114l15-23 15 23Z" fill="#171c27" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="114" y="56" fill="#83d4db" font-family="monospace" font-size="6.5" font-weight="650">ada@forge</text>
+<text x="114" y="72" fill="#fffbef" font-family="monospace" font-size="7" font-weight="500">OS     Arch Linux</text>
+<text x="114" y="83" fill="#fffbef" font-family="monospace" font-size="7" font-weight="500">HOST   workbench</text>
+<text x="114" y="94" fill="#fffbef" font-family="monospace" font-size="7" font-weight="500">SHELL  fish</text>
+<text x="114" y="105" fill="#fffbef" font-family="monospace" font-size="7" font-weight="500">REPOS  24</text>
+<text x="114" y="116" fill="#fffbef" font-family="monospace" font-size="7" font-weight="500">UPTIME 3 years</text>
+<rect x="114" y="127" width="12" height="8" fill="#d47783" rx="0" stroke="none" stroke-width="1"/>
+<rect x="127" y="127" width="12" height="8" fill="#e5bc7b" rx="0" stroke="none" stroke-width="1"/>
+<rect x="140" y="127" width="12" height="8" fill="#99ca99" rx="0" stroke="none" stroke-width="1"/>
+<rect x="153" y="127" width="12" height="8" fill="#8abfd3" rx="0" stroke="none" stroke-width="1"/>
+<rect x="166" y="127" width="12" height="8" fill="#b59ac9" rx="0" stroke="none" stroke-width="1"/>
+</svg>

@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Live Status / Activity Feed profile study</title>
+<rect x="0" y="0" width="240" height="170" fill="#eff0e7" rx="0" stroke="none" stroke-width="1"/>
+<ellipse cx="20" cy="24" rx="5" ry="5" fill="#4c9369" stroke="none" stroke-width="1"/>
+<text x="33" y="28" fill="#172023" font-family="Arial" font-size="16" font-weight="750">Live activity</text>
+<path d="M25 49L25 142" fill="none" stroke="#adbdaf" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="25" cy="56" rx="6" ry="6" fill="#3f846d" stroke="none" stroke-width="1"/>
+<text x="42" y="58" fill="#172023" font-family="Arial" font-size="11" font-weight="750">Pushed a commit</text>
+<text x="42" y="70" fill="#67736c" font-family="monospace" font-size="7" font-weight="500">fern / main · just now</text>
+<ellipse cx="25" cy="94" rx="6" ry="6" fill="#698caa" stroke="none" stroke-width="1"/>
+<text x="42" y="96" fill="#172023" font-family="Arial" font-size="11" font-weight="750">Reviewed patch #18</text>
+<text x="42" y="108" fill="#67736c" font-family="monospace" font-size="7" font-weight="500">orbit / parser · 2h ago</text>
+<ellipse cx="25" cy="132" rx="6" ry="6" fill="#c19164" stroke="none" stroke-width="1"/>
+<text x="42" y="134" fill="#172023" font-family="Arial" font-size="11" font-weight="750">Opened a release</text>
+<text x="42" y="146" fill="#67736c" font-family="monospace" font-size="7" font-weight="500">tide / v1.2 · yesterday</text>
+</svg>

@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>ASCII portrait README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#d0d8e5"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="22" y="36" width="193" height="111" rx="4" fill="#263b38"/>
+<text x="37" y="60" font-family="Menlo,monospace" font-size="14" font-weight="400" fill="#bce3ad" text-anchor="start" xml:space="preserve"> /\_/\</text>
+<text x="37" y="75" font-family="Menlo,monospace" font-size="14" font-weight="400" fill="#bce3ad" text-anchor="start" xml:space="preserve">( o.o )</text>
+<text x="37" y="90" font-family="Menlo,monospace" font-size="14" font-weight="400" fill="#bce3ad" text-anchor="start" xml:space="preserve"> &gt; ^ &lt;</text>
+<text x="37" y="105" font-family="Menlo,monospace" font-size="14" font-weight="400" fill="#bce3ad" text-anchor="start" xml:space="preserve">/|   |\</text>
+<text x="37" y="120" font-family="Menlo,monospace" font-size="14" font-weight="400" fill="#bce3ad" text-anchor="start" xml:space="preserve"> (_|_)</text>
+<path d="M113 54L113 132" fill="none" stroke="#578071" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="126" y="83" font-family="Menlo,monospace" font-size="17" font-weight="400" fill="#fffdf5" text-anchor="start" xml:space="preserve">sam</text>
+<text x="126" y="101" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#d8e6d9" text-anchor="start" xml:space="preserve">OPEN-SOURCE</text>
+<text x="126" y="114" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#d8e6d9" text-anchor="start" xml:space="preserve">TOOLMAKER</text>
+</svg>

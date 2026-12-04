@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Neural Network profile study</title>
+<rect x="0" y="0" width="240" height="170" fill="#171a31" rx="0" stroke="none" stroke-width="1"/>
+<path d="M32 88L76 43" fill="none" stroke="#434765" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M32 88L76 83" fill="none" stroke="#434765" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M32 88L76 125" fill="none" stroke="#76e3d3" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M76 43L129 30" fill="none" stroke="#434765" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M76 43L129 66" fill="none" stroke="#76e3d3" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M76 43L129 102" fill="none" stroke="#434765" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M76 43L129 138" fill="none" stroke="#434765" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M76 83L129 30" fill="none" stroke="#76e3d3" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M76 83L129 66" fill="none" stroke="#434765" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M76 83L129 102" fill="none" stroke="#434765" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M76 83L129 138" fill="none" stroke="#76e3d3" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M76 125L129 30" fill="none" stroke="#434765" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M76 125L129 66" fill="none" stroke="#434765" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M76 125L129 102" fill="none" stroke="#76e3d3" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M76 125L129 138" fill="none" stroke="#434765" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M129 30L185 53" fill="none" stroke="#76e3d3" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M129 30L185 112" fill="none" stroke="#434765" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M129 66L185 53" fill="none" stroke="#434765" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M129 66L185 112" fill="none" stroke="#434765" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M129 102L185 53" fill="none" stroke="#434765" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M129 102L185 112" fill="none" stroke="#76e3d3" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M129 138L185 53" fill="none" stroke="#76e3d3" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M129 138L185 112" fill="none" stroke="#434765" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M185 53L215 82" fill="none" stroke="#76e3d3" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M185 112L215 82" fill="none" stroke="#434765" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="32" cy="88" rx="5" ry="5" fill="#232441" stroke="#b5a4eb" stroke-width="1"/>
+<ellipse cx="32" cy="88" rx="2" ry="2" fill="#f5c99d" stroke="none" stroke-width="1"/>
+<ellipse cx="76" cy="43" rx="5" ry="5" fill="#232441" stroke="#b5a4eb" stroke-width="1"/>
+<ellipse cx="76" cy="43" rx="2" ry="2" fill="#82f0d7" stroke="none" stroke-width="1"/>
+<ellipse cx="76" cy="83" rx="5" ry="5" fill="#232441" stroke="#b5a4eb" stroke-width="1"/>
+<ellipse cx="76" cy="83" rx="2" ry="2" fill="#f5c99d" stroke="none" stroke-width="1"/>
+<ellipse cx="76" cy="125" rx="5" ry="5" fill="#232441" stroke="#b5a4eb" stroke-width="1"/>
+<ellipse cx="76" cy="125" rx="2" ry="2" fill="#82f0d7" stroke="none" stroke-width="1"/>
+<ellipse cx="129" cy="30" rx="5" ry="5" fill="#232441" stroke="#b5a4eb" stroke-width="1"/>
+<ellipse cx="129" cy="30" rx="2" ry="2" fill="#f5c99d" stroke="none" stroke-width="1"/>
+<ellipse cx="129" cy="66" rx="5" ry="5" fill="#232441" stroke="#b5a4eb" stroke-width="1"/>
+<ellipse cx="129" cy="66" rx="2" ry="2" fill="#82f0d7" stroke="none" stroke-width="1"/>
+<ellipse cx="129" cy="102" rx="5" ry="5" fill="#232441" stroke="#b5a4eb" stroke-width="1"/>
+<ellipse cx="129" cy="102" rx="2" ry="2" fill="#f5c99d" stroke="none" stroke-width="1"/>
+<ellipse cx="129" cy="138" rx="5" ry="5" fill="#232441" stroke="#b5a4eb" stroke-width="1"/>
+<ellipse cx="129" cy="138" rx="2" ry="2" fill="#82f0d7" stroke="none" stroke-width="1"/>
+<ellipse cx="185" cy="53" rx="5" ry="5" fill="#232441" stroke="#b5a4eb" stroke-width="1"/>
+<ellipse cx="185" cy="53" rx="2" ry="2" fill="#f5c99d" stroke="none" stroke-width="1"/>
+<ellipse cx="185" cy="112" rx="5" ry="5" fill="#232441" stroke="#b5a4eb" stroke-width="1"/>
+<ellipse cx="185" cy="112" rx="2" ry="2" fill="#82f0d7" stroke="none" stroke-width="1"/>
+<ellipse cx="215" cy="82" rx="5" ry="5" fill="#232441" stroke="#b5a4eb" stroke-width="1"/>
+<ellipse cx="215" cy="82" rx="2" ry="2" fill="#f5c99d" stroke="none" stroke-width="1"/>
+<text x="12" y="17" fill="#d0caf3" font-family="monospace" font-size="6.5" font-weight="650">SIGNAL / CONTRIBUTION NETWORK</text>
+<text x="160" y="155" fill="#80e8d5" font-family="monospace" font-size="6.5" font-weight="650">OUTPUT 0.94</text>
+</svg>

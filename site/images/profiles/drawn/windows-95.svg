@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Windows 95 profile study</title>
+<rect x="0" y="0" width="240" height="170" fill="#137d79" rx="0" stroke="none" stroke-width="1"/>
+<rect x="30" y="22" width="181" height="119" fill="#bdbeb9" rx="0" stroke="#fffbef" stroke-width="1.5"/>
+<rect x="34" y="26" width="173" height="16" fill="#1b377c" rx="0" stroke="none" stroke-width="1"/>
+<text x="39" y="37" fill="#fffbef" font-family="monospace" font-size="6.5" font-weight="650">My Profile</text>
+<rect x="194" y="29" width="10" height="10" fill="#c5c6c2" rx="0" stroke="none" stroke-width="1"/>
+<text x="196" y="37" fill="#172023" font-family="monospace" font-size="9" font-weight="500">×</text>
+<text x="39" y="54" fill="#172023" font-family="monospace" font-size="7" font-weight="500">File   Edit   View   Help</text>
+<rect x="38" y="60" width="165" height="55" fill="#fffbef" rx="0" stroke="#707573" stroke-width="1"/>
+<path d="M46 76h12l3 4h16v16H46Z" fill="#e5c065" stroke="#8c793f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="83" y="85" fill="#172023" font-family="monospace" font-size="6.5" font-weight="650">Repositories</text>
+<text x="83" y="98" fill="#172023" font-family="monospace" font-size="6.5" font-weight="650">24 objects</text>
+<rect x="38" y="121" width="165" height="12" fill="#c4c5c0" rx="0" stroke="#878986" stroke-width="1"/>
+<text x="42" y="130" fill="#172023" font-family="monospace" font-size="6.5" font-weight="650">Ready</text>
+<rect x="0" y="153" width="240" height="17" fill="#bdbeb9" rx="0" stroke="none" stroke-width="1"/>
+<rect x="3" y="155" width="40" height="12" fill="none" rx="0" stroke="#fffbef" stroke-width="1"/>
+<text x="9" y="164" fill="#172023" font-family="monospace" font-size="6.5" font-weight="650">Start</text>
+</svg>

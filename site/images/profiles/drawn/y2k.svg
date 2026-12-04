@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Y2K profile study</title>
+<defs><linearGradient id="paper" x2="95%" y2="100%"><stop offset="0" stop-color="#827ac0"/><stop offset="0.5" stop-color="#c1c5e1"/><stop offset="1" stop-color="#a0d4df"/></linearGradient><linearGradient id="chrome" x2="95%" y2="100%"><stop offset="0" stop-color="#505778"/><stop offset="0.25" stop-color="#eaf6ff"/><stop offset="0.5" stop-color="#8faac7"/><stop offset="0.75" stop-color="#f5e1ef"/><stop offset="1" stop-color="#56607e"/></linearGradient></defs>
+<rect x="0" y="0" width="240" height="170" fill="url(#paper)" rx="0" stroke="none" stroke-width="1"/>
+<g transform="rotate(-20 121 83)">
+<ellipse cx="121" cy="83" rx="77" ry="33" fill="none" stroke="url(#chrome)" stroke-width="10"/>
+<ellipse cx="121" cy="83" rx="30" ry="54" fill="none" stroke="url(#chrome)" stroke-width="8"/>
+</g>
+<path d="M173 31q0 12 12 12q-12 0 -12 12q0 -12 -12 -12q12 0 12 -12Z" fill="#fffbef" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M59 96q0 7 7 7q-7 0 -7 7q0 -7 -7 -7q7 0 7 -7Z" fill="#fffbef" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="14" y="145" fill="#323856" font-family="Arial" font-size="19" font-weight="750">CYBER.LIN</text>
+<text x="163" y="153" fill="#323856" font-family="monospace" font-size="6.5" font-weight="650">WEB / 2K</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>IDE / Code Editor profile study</title>
+<rect x="0" y="0" width="240" height="170" fill="#202536" rx="0" stroke="none" stroke-width="1"/>
+<rect x="10" y="17" width="220" height="136" fill="#151924" rx="4" stroke="none" stroke-width="1"/>
+<rect x="10" y="17" width="220" height="16" fill="#343c50" rx="4" stroke="none" stroke-width="1"/>
+<text x="17" y="28" fill="#c5c6e1" font-family="monospace" font-size="6.5" font-weight="650">forge / workspace</text>
+<rect x="10" y="33" width="64" height="120" fill="#292e40" rx="0" stroke="none" stroke-width="1"/>
+<text x="16" y="49" fill="#bac4dd" font-family="monospace" font-size="7" font-weight="500">▾ src</text>
+<text x="16" y="64" fill="#bac4dd" font-family="monospace" font-size="7" font-weight="500">  lib</text>
+<text x="16" y="79" fill="#bac4dd" font-family="monospace" font-size="7" font-weight="500">  index.ts</text>
+<text x="16" y="94" fill="#bac4dd" font-family="monospace" font-size="7" font-weight="500">▾ docs</text>
+<text x="16" y="109" fill="#bac4dd" font-family="monospace" font-size="7" font-weight="500">  README</text>
+<rect x="74" y="33" width="65" height="16" fill="#404764" rx="0" stroke="none" stroke-width="1"/>
+<text x="80" y="44" fill="#fffbef" font-family="monospace" font-size="6.5" font-weight="650">profile.ts</text>
+<text x="79" y="67" fill="#647086" font-family="monospace" font-size="6" font-weight="500">1</text>
+<text x="92" y="67" fill="#dd9bdd" font-family="monospace" font-size="7" font-weight="500">export const ada = {</text>
+<text x="79" y="79" fill="#647086" font-family="monospace" font-size="6" font-weight="500">2</text>
+<text x="92" y="79" fill="#aacee8" font-family="monospace" font-size="7" font-weight="500">  role: 'engineer',</text>
+<text x="79" y="91" fill="#647086" font-family="monospace" font-size="6" font-weight="500">3</text>
+<text x="92" y="91" fill="#d2c19d" font-family="monospace" font-size="7" font-weight="500">  tools: [</text>
+<text x="79" y="103" fill="#647086" font-family="monospace" font-size="6" font-weight="500">4</text>
+<text x="92" y="103" fill="#dd9bdd" font-family="monospace" font-size="7" font-weight="500">    'rust', 'lua'</text>
+<text x="79" y="115" fill="#647086" font-family="monospace" font-size="6" font-weight="500">5</text>
+<text x="92" y="115" fill="#aacee8" font-family="monospace" font-size="7" font-weight="500">  ],</text>
+<text x="79" y="127" fill="#647086" font-family="monospace" font-size="6" font-weight="500">6</text>
+<text x="92" y="127" fill="#d2c19d" font-family="monospace" font-size="7" font-weight="500">}</text>
+<rect x="10" y="147" width="220" height="6" fill="#5268a3" rx="0" stroke="none" stroke-width="1"/>
+</svg>

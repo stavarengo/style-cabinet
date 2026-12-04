@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Achievement / Trophy Wall profile study</title>
+<rect x="0" y="0" width="240" height="170" fill="#253342" rx="0" stroke="none" stroke-width="1"/>
+<text x="14" y="22" fill="#fffbef" font-family="monospace" font-size="6.5" font-weight="650">MAINTAINER / TROPHY CABINET</text>
+<g transform="translate(49 120) scale(0.75)">
+<path d="M-18-60h36v14q0 17-15 20v14l11 6h-28l11-6v-14q-15-3-15-20Z" fill="#bd8c68" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-19-55h-9q0 22 17 20m31-20h9q0 22-17 20" fill="none" stroke="#bd8c68" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 -52q0 6 6 6q-6 0 -6 6q0 -6 -6 -6q6 0 6 -6Z" fill="#fff3c9" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="-19" y="-6" width="38" height="7" fill="#756654" rx="0" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(119 120) scale(1)">
+<path d="M-18-60h36v14q0 17-15 20v14l11 6h-28l11-6v-14q-15-3-15-20Z" fill="#f2c56b" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-19-55h-9q0 22 17 20m31-20h9q0 22-17 20" fill="none" stroke="#f2c56b" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 -52q0 6 6 6q-6 0 -6 6q0 -6 -6 -6q6 0 6 -6Z" fill="#fff3c9" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="-19" y="-6" width="38" height="7" fill="#756654" rx="0" stroke="none" stroke-width="1"/>
+</g>
+<g transform="translate(189 120) scale(0.85)">
+<path d="M-18-60h36v14q0 17-15 20v14l11 6h-28l11-6v-14q-15-3-15-20Z" fill="#c1ced4" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-19-55h-9q0 22 17 20m31-20h9q0 22-17 20" fill="none" stroke="#c1ced4" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 -52q0 6 6 6q-6 0 -6 6q0 -6 -6 -6q6 0 6 -6Z" fill="#fff3c9" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="-19" y="-6" width="38" height="7" fill="#756654" rx="0" stroke="none" stroke-width="1"/>
+</g>
+<rect x="18" y="122" width="204" height="5" fill="#9c8062" rx="0" stroke="none" stroke-width="1"/>
+<text x="36" y="143" fill="#fffbef" font-family="monospace" font-size="6.5" font-weight="650">STARS</text>
+<text x="105" y="143" fill="#fffbef" font-family="monospace" font-size="6.5" font-weight="650">COMMITS</text>
+<text x="174" y="143" fill="#fffbef" font-family="monospace" font-size="6.5" font-weight="650">REVIEWS</text>
+</svg>

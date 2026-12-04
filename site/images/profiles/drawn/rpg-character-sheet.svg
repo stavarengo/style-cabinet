@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>RPG Character Sheet profile study</title>
+<rect x="0" y="0" width="240" height="170" fill="#403747" rx="0" stroke="none" stroke-width="1"/>
+<rect x="12" y="12" width="216" height="146" fill="#e9d8ae" rx="3" stroke="#ae965f" stroke-width="2"/>
+<text x="22" y="28" fill="#172023" font-family="monospace" font-size="6.5" font-weight="650">CHARACTER RECORD</text>
+<rect x="22" y="36" width="77" height="88" fill="#6b7374" rx="2" stroke="#95804d" stroke-width="2"/>
+<path d="M41 97l18-43 19 43Z" fill="#48516d" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M38 80l24-36 17 36Z" fill="#abb8c0" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M48 82h27l-5 10H54Z" fill="#5e4d48" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M77 102L87 52" fill="none" stroke="#e4c486" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M87 45q0 5 5 5q-5 0 -5 5q0 -5 -5 -5q5 0 5 -5Z" fill="#fffbef" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="109" y="55" fill="#172023" font-family="Arial" font-size="15" font-weight="750">Code mage</text>
+<text x="110" y="77" fill="#172023" font-family="monospace" font-size="6.5" font-weight="650">STR</text>
+<rect x="132" y="71" width="76" height="6" fill="#c3b394" rx="0" stroke="none" stroke-width="1"/>
+<rect x="132" y="71" width="42" height="6" fill="#657a68" rx="0" stroke="none" stroke-width="1"/>
+<text x="110" y="94" fill="#172023" font-family="monospace" font-size="6.5" font-weight="650">INT</text>
+<rect x="132" y="88" width="76" height="6" fill="#c3b394" rx="0" stroke="none" stroke-width="1"/>
+<rect x="132" y="88" width="71" height="6" fill="#657a68" rx="0" stroke="none" stroke-width="1"/>
+<text x="110" y="111" fill="#172023" font-family="monospace" font-size="6.5" font-weight="650">DEX</text>
+<rect x="132" y="105" width="76" height="6" fill="#c3b394" rx="0" stroke="none" stroke-width="1"/>
+<rect x="132" y="105" width="53" height="6" fill="#657a68" rx="0" stroke="none" stroke-width="1"/>
+<text x="22" y="143" fill="#172023" font-family="monospace" font-size="6.5" font-weight="650">LEVEL 12</text>
+<rect x="83" y="137" width="123" height="6" fill="#ccbb96" rx="0" stroke="none" stroke-width="1"/>
+<rect x="83" y="137" width="87" height="6" fill="#887498" rx="0" stroke="none" stroke-width="1"/>
+</svg>

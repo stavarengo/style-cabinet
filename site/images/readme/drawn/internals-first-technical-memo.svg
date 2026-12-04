@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Internals-first technical memo README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#d8cde0"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="25" y="52" font-family="Georgia,serif" font-size="19" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Storage layout</text>
+<rect x="25" y="64" width="43" height="24" rx="0" fill="#263e57"/>
+<text x="30" y="80" font-family="Menlo,monospace" font-size="8" font-weight="400" fill="#fffdf5" text-anchor="start" xml:space="preserve">type</text>
+<rect x="69" y="64" width="36" height="24" rx="0" fill="#578071"/>
+<text x="74" y="80" font-family="Menlo,monospace" font-size="8" font-weight="400" fill="#fffdf5" text-anchor="start" xml:space="preserve">size</text>
+<rect x="106" y="64" width="104" height="24" rx="0" fill="#77608a"/>
+<text x="111" y="80" font-family="Menlo,monospace" font-size="8" font-weight="400" fill="#fffdf5" text-anchor="start" xml:space="preserve">object bytes</text>
+<path d="M46 89v17h37m40 -17v37h19" fill="none" stroke="#578071" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="85" y="109" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">TREE</text>
+<text x="145" y="129" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">BLOB</text>
+<text x="25" y="147" font-family="Georgia,serif" font-size="10" font-weight="400" fill="#263b38" text-anchor="start" xml:space="preserve">Trees refer to immutable objects.</text>
+</svg>

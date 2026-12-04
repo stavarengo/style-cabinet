@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Swiss / International Typographic profile study</title>
+<rect x="0" y="0" width="240" height="170" fill="#e8e4d8" rx="0" stroke="none" stroke-width="1"/>
+<rect x="12" y="12" width="70" height="95" fill="#e64730" rx="0" stroke="none" stroke-width="1"/>
+<ellipse cx="80" cy="108" rx="38" ry="38" fill="#20201f" stroke="none" stroke-width="1"/>
+<rect x="81" y="69" width="39" height="39" fill="#e8e4d8" rx="0" stroke="none" stroke-width="1"/>
+<rect x="13" y="111" width="27" height="46" fill="#20201f" rx="0" stroke="none" stroke-width="1"/>
+<path d="M128 12L128 157" fill="none" stroke="#20201f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="135" y="47" fill="#20201f" font-family="Arial" font-size="38" font-weight="750">01</text>
+<text x="135" y="83" fill="#20201f" font-family="Arial" font-size="23" font-weight="750">Ada Lin</text>
+<text x="136" y="102" fill="#20201f" font-family="monospace" font-size="6.5" font-weight="650">SYSTEMS DESIGN</text>
+<path d="M135 131L227 131" fill="none" stroke="#20201f" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="136" y="151" fill="#20201f" font-family="monospace" font-size="6.5" font-weight="650">REPOSITORIES  ↗</text>
+</svg>

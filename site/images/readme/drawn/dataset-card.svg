@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Dataset card README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#e9d8b8"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="25" y="52" font-family="Georgia,serif" font-size="19" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Tide observations</text>
+<text x="25" y="70" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">2012—2021  /  DAILY READINGS</text>
+<rect x="25" y="98" width="7" height="8" rx="0" fill="#578071"/>
+<rect x="34" y="92" width="7" height="14" rx="0" fill="#578071"/>
+<rect x="43" y="87" width="7" height="19" rx="0" fill="#578071"/>
+<rect x="52" y="94" width="7" height="12" rx="0" fill="#578071"/>
+<rect x="61" y="90" width="7" height="16" rx="0" fill="#578071"/>
+<rect x="70" y="97" width="7" height="9" rx="0" fill="#578071"/>
+<rect x="79" y="85" width="7" height="21" rx="0" fill="#578071"/>
+<rect x="88" y="82" width="7" height="24" rx="0" fill="#578071"/>
+<rect x="97" y="89" width="7" height="17" rx="0" fill="#578071"/>
+<rect x="106" y="95" width="7" height="11" rx="0" fill="#578071"/>
+<rect x="115" y="98" width="7" height="8" rx="0" fill="#578071"/>
+<rect x="124" y="87" width="7" height="19" rx="0" fill="#578071"/>
+<rect x="133" y="99" width="7" height="7" rx="0" fill="#578071"/>
+<rect x="142" y="90" width="7" height="16" rx="0" fill="#578071"/>
+<rect x="151" y="85" width="7" height="21" rx="0" fill="#578071"/>
+<rect x="160" y="88" width="7" height="18" rx="0" fill="#578071"/>
+<rect x="169" y="93" width="7" height="13" rx="0" fill="#578071"/>
+<rect x="178" y="97" width="7" height="9" rx="0" fill="#578071"/>
+<rect x="187" y="85" width="7" height="21" rx="0" fill="#578071"/>
+<rect x="196" y="81" width="7" height="25" rx="0" fill="#578071"/>
+<rect x="25" y="115" width="111" height="17" rx="0" fill="#263e57"/>
+<text x="30" y="126" font-family="Helvetica,Arial,sans-serif" font-size="8" font-weight="400" fill="#fffdf5" text-anchor="start" xml:space="preserve">Train</text>
+<rect x="137" y="115" width="37" height="17" rx="0" fill="#497caf"/>
+<text x="142" y="126" font-family="Helvetica,Arial,sans-serif" font-size="8" font-weight="400" fill="#fffdf5" text-anchor="start" xml:space="preserve">Valid.</text>
+<rect x="175" y="115" width="34" height="17" rx="0" fill="#987454"/>
+<text x="180" y="126" font-family="Helvetica,Arial,sans-serif" font-size="8" font-weight="400" fill="#fffdf5" text-anchor="start" xml:space="preserve">Test</text>
+<text x="25" y="146" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">GAP: OFFSHORE SENSORS</text>
+</svg>

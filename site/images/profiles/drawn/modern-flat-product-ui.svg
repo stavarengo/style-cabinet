@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Modern Flat / Product UI profile study</title>
+<rect x="0" y="0" width="240" height="170" fill="#eaf0f6" rx="0" stroke="none" stroke-width="1"/>
+<rect x="13" y="15" width="214" height="140" fill="white" rx="9" stroke="none" stroke-width="1"/>
+<rect x="13" y="15" width="214" height="24" fill="#2b65ad" rx="7" stroke="none" stroke-width="1"/>
+<text x="25" y="31" fill="#fffbef" font-family="monospace" font-size="6.5" font-weight="650">WORKSPACE / ADA</text>
+<text x="25" y="62" fill="#172023" font-family="Arial" font-size="15" font-weight="750">Repositories</text>
+<rect x="24" y="73" width="16" height="16" fill="#dcf2e6" rx="4" stroke="none" stroke-width="1"/>
+<path d="M28 78h8v6h-8Z" fill="none" stroke="#546a74" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="48" y="84" fill="#172023" font-family="Arial" font-size="9" font-weight="750">Fern CLI</text>
+<rect x="178" y="75" width="33" height="11" fill="#edf3f7" rx="5" stroke="none" stroke-width="1"/>
+<text x="184" y="83" fill="#647b8a" font-family="monospace" font-size="5" font-weight="500">Public</text>
+<path d="M24 93L211 93" fill="none" stroke="#e9edf0" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="24" y="97" width="16" height="16" fill="#e0e9fa" rx="4" stroke="none" stroke-width="1"/>
+<path d="M28 102h8v6h-8Z" fill="none" stroke="#546a74" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="48" y="108" fill="#172023" font-family="Arial" font-size="9" font-weight="750">Orbit UI</text>
+<rect x="178" y="99" width="33" height="11" fill="#edf3f7" rx="5" stroke="none" stroke-width="1"/>
+<text x="184" y="107" fill="#647b8a" font-family="monospace" font-size="5" font-weight="500">Public</text>
+<path d="M24 117L211 117" fill="none" stroke="#e9edf0" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="24" y="121" width="16" height="16" fill="#fbe7d7" rx="4" stroke="none" stroke-width="1"/>
+<path d="M28 126h8v6h-8Z" fill="none" stroke="#546a74" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="48" y="132" fill="#172023" font-family="Arial" font-size="9" font-weight="750">Patch kit</text>
+<rect x="178" y="123" width="33" height="11" fill="#edf3f7" rx="5" stroke="none" stroke-width="1"/>
+<text x="184" y="131" fill="#647b8a" font-family="monospace" font-size="5" font-weight="500">Public</text>
+<path d="M24 141L211 141" fill="none" stroke="#e9edf0" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

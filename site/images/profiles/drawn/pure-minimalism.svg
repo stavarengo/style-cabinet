@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Pure Minimalism profile study</title>
+<rect x="0" y="0" width="240" height="170" fill="#faf9f4" rx="0" stroke="none" stroke-width="1"/>
+<path d="M31 38q4-11 16-12-1 13-13 16Z" fill="#383f37" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M32 43l9-10" fill="none" stroke="#fffbef" stroke-width="0.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="30" y="77" fill="#172023" font-family="Georgia" font-size="23" font-weight="500">Ada Lin</text>
+<text x="31" y="96" fill="#595f58" font-family="Arial" font-size="9" font-weight="500">I make small tools.</text>
+<text x="31" y="126" fill="#172023" font-family="monospace" font-size="8" font-weight="500">Work</text>
+<path d="M31 129L51 129" fill="none" stroke="#172023" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="66" y="126" fill="#172023" font-family="monospace" font-size="8" font-weight="500">Mail</text>
+<path d="M66 129L85 129" fill="none" stroke="#172023" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Desktop OS profile study</title>
+<defs><linearGradient id="paper" x2="95%" y2="100%"><stop offset="0" stop-color="#4e6a99"/><stop offset="1" stop-color="#b497ba"/></linearGradient></defs>
+<rect x="0" y="0" width="240" height="170" fill="url(#paper)" rx="0" stroke="none" stroke-width="1"/>
+<rect x="13" y="19" width="21" height="17" fill="#f5d492" rx="3" stroke="none" stroke-width="1"/>
+<text x="9" y="46" fill="#fffbef" font-family="monospace" font-size="6.5" font-weight="650">Projects</text>
+<rect x="56" y="24" width="144" height="89" fill="#e8e8f4" rx="5" stroke="none" stroke-width="1"/>
+<rect x="56" y="24" width="144" height="14" fill="#d4d7e5" rx="4" stroke="none" stroke-width="1"/>
+<ellipse cx="64" cy="31" rx="2" ry="2" fill="#e48682" stroke="none" stroke-width="1"/>
+<ellipse cx="70" cy="31" rx="2" ry="2" fill="#e4c378" stroke="none" stroke-width="1"/>
+<ellipse cx="76" cy="31" rx="2" ry="2" fill="#8ab49a" stroke="none" stroke-width="1"/>
+<rect x="72" y="52" width="22" height="17" fill="#8cb3d3" rx="2" stroke="none" stroke-width="1"/>
+<rect x="72" y="49" width="10" height="5" fill="#8cb3d3" rx="2" stroke="none" stroke-width="1"/>
+<rect x="112" y="52" width="22" height="17" fill="#8cb3d3" rx="2" stroke="none" stroke-width="1"/>
+<rect x="112" y="49" width="10" height="5" fill="#8cb3d3" rx="2" stroke="none" stroke-width="1"/>
+<rect x="152" y="52" width="22" height="17" fill="#8cb3d3" rx="2" stroke="none" stroke-width="1"/>
+<rect x="152" y="49" width="10" height="5" fill="#8cb3d3" rx="2" stroke="none" stroke-width="1"/>
+<rect x="97" y="74" width="119" height="57" fill="#333649" rx="4" stroke="none" stroke-width="1"/>
+<text x="105" y="87" fill="#fffbef" font-family="monospace" font-size="6.5" font-weight="650">Terminal</text>
+<text x="105" y="105" fill="#cedac8" font-family="monospace" font-size="8" font-weight="500">~ git status</text>
+<rect x="57" y="142" width="126" height="17" fill="#dad9e7" rx="6" stroke="none" stroke-width="1"/>
+<rect x="65" y="145" width="12" height="11" fill="#88a4cb" rx="3" stroke="none" stroke-width="1"/>
+<rect x="85" y="145" width="12" height="11" fill="#90b7a4" rx="3" stroke="none" stroke-width="1"/>
+<rect x="105" y="145" width="12" height="11" fill="#d38e87" rx="3" stroke="none" stroke-width="1"/>
+<rect x="125" y="145" width="12" height="11" fill="#88a4cb" rx="3" stroke="none" stroke-width="1"/>
+<rect x="145" y="145" width="12" height="11" fill="#90b7a4" rx="3" stroke="none" stroke-width="1"/>
+<rect x="165" y="145" width="12" height="11" fill="#d38e87" rx="3" stroke="none" stroke-width="1"/>
+</svg>

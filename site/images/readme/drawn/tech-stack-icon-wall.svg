@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Tech-stack icon wall README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#c5dcdb"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="25" y="52" font-family="Georgia,serif" font-size="19" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">My toolkit</text>
+<rect x="25" y="62" width="59" height="37" rx="3" fill="#263b38"/>
+<text x="54" y="80" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#fffdf5" text-anchor="middle" xml:space="preserve">⚙</text>
+<text x="54" y="93" font-family="Menlo,monospace" font-size="8" font-weight="500" fill="#fffdf5" text-anchor="middle" xml:space="preserve">Rust</text>
+<rect x="88" y="62" width="59" height="37" rx="3" fill="#497caf"/>
+<text x="117" y="80" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#fffdf5" text-anchor="middle" xml:space="preserve">»</text>
+<text x="117" y="93" font-family="Menlo,monospace" font-size="8" font-weight="500" fill="#fffdf5" text-anchor="middle" xml:space="preserve">Go</text>
+<rect x="151" y="62" width="59" height="37" rx="3" fill="#263e57"/>
+<text x="180" y="80" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#fffdf5" text-anchor="middle" xml:space="preserve">☾</text>
+<text x="180" y="93" font-family="Menlo,monospace" font-size="8" font-weight="500" fill="#fffdf5" text-anchor="middle" xml:space="preserve">Lua</text>
+<rect x="25" y="104" width="59" height="37" rx="3" fill="#578071"/>
+<text x="54" y="122" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#fffdf5" text-anchor="middle" xml:space="preserve">⌁</text>
+<text x="54" y="135" font-family="Menlo,monospace" font-size="8" font-weight="500" fill="#fffdf5" text-anchor="middle" xml:space="preserve">Linux</text>
+<rect x="88" y="104" width="59" height="37" rx="3" fill="#a35c46"/>
+<text x="117" y="122" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#fffdf5" text-anchor="middle" xml:space="preserve">⑂</text>
+<text x="117" y="135" font-family="Menlo,monospace" font-size="8" font-weight="500" fill="#fffdf5" text-anchor="middle" xml:space="preserve">Git</text>
+<rect x="151" y="104" width="59" height="37" rx="3" fill="#735886"/>
+<text x="180" y="122" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#fffdf5" text-anchor="middle" xml:space="preserve">⬡</text>
+<text x="180" y="135" font-family="Menlo,monospace" font-size="8" font-weight="500" fill="#fffdf5" text-anchor="middle" xml:space="preserve">Podman</text>
+</svg>

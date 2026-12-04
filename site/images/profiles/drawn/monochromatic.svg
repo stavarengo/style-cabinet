@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Monochromatic profile study</title>
+<rect x="0" y="0" width="240" height="170" fill="#d8d8d5" rx="0" stroke="none" stroke-width="1"/>
+<rect x="12" y="13" width="91" height="144" fill="#393a39" rx="0" stroke="none" stroke-width="1"/>
+<path d="M12 90q33-62 91-50" fill="none" stroke="#666765" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M12 96q33-62 91-50" fill="none" stroke="#999a96" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M12 102q33-62 91-50" fill="none" stroke="#c2c2bd" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M12 108q33-62 91-50" fill="none" stroke="#666765" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M12 114q33-62 91-50" fill="none" stroke="#999a96" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M12 120q33-62 91-50" fill="none" stroke="#c2c2bd" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M12 126q33-62 91-50" fill="none" stroke="#666765" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M12 132q33-62 91-50" fill="none" stroke="#999a96" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M12 138q33-62 91-50" fill="none" stroke="#c2c2bd" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M12 144q33-62 91-50" fill="none" stroke="#666765" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M12 150q33-62 91-50" fill="none" stroke="#999a96" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="116" y="28" fill="#555" font-family="monospace" font-size="6.5" font-weight="650">SELECTED WORK</text>
+<text x="114" y="79" fill="#303130" font-family="Georgia" font-size="31" font-weight="500">Ada</text>
+<text x="114" y="108" fill="#303130" font-family="Georgia" font-size="31" font-weight="500">Lin</text>
+<path d="M116 122L219 122" fill="none" stroke="#777" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="116" y="143" fill="#444" font-family="monospace" font-size="6.5" font-weight="650">SOFTWARE / 01</text>
+</svg>

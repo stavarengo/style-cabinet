@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Diagram-led architecture README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#e9d8b8"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="25" y="52" font-family="Georgia,serif" font-size="19" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Inside the worker</text>
+<path d="M68 97H86" fill="none" stroke="#578071" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M130 97H145V74H159" fill="none" stroke="#578071" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M145 97V121H159" fill="none" stroke="#578071" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="24" y="85" width="47" height="24" rx="3" fill="#d8e6d9"/>
+<text x="47" y="100" font-family="Menlo,monospace" font-size="9" font-weight="500" fill="#263b38" text-anchor="middle" xml:space="preserve">Client</text>
+<rect x="84" y="85" width="47" height="24" rx="3" fill="#263b38"/>
+<text x="107" y="100" font-family="Menlo,monospace" font-size="9" font-weight="500" fill="#fffdf5" text-anchor="middle" xml:space="preserve">Queue</text>
+<rect x="158" y="62" width="47" height="24" rx="3" fill="#d8e6d9"/>
+<text x="181" y="77" font-family="Menlo,monospace" font-size="9" font-weight="500" fill="#263b38" text-anchor="middle" xml:space="preserve">Worker</text>
+<rect x="158" y="109" width="47" height="24" rx="3" fill="#d8e6d9"/>
+<text x="181" y="124" font-family="Menlo,monospace" font-size="9" font-weight="500" fill="#263b38" text-anchor="middle" xml:space="preserve">Store</text>
+</svg>

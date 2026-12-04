@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Contributor onboarding README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#d0d8e5"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="25" y="52" font-family="Georgia,serif" font-size="19" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Your first patch</text>
+<path d="M38 69v66M38 74q0 10 16 15v20q0 18 -16 24" fill="none" stroke="#578071" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="38" cy="70" r="6" fill="#263e57"/>
+<circle cx="38" cy="70" r="2" fill="#fffdf5"/>
+<text x="69" y="74" font-family="Georgia,serif" font-size="12" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Clone the repo</text>
+<circle cx="54" cy="101" r="6" fill="#578071"/>
+<circle cx="54" cy="101" r="2" fill="#fffdf5"/>
+<text x="69" y="105" font-family="Georgia,serif" font-size="12" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Run the tests</text>
+<circle cx="38" cy="134" r="6" fill="#8e6d91"/>
+<circle cx="38" cy="134" r="2" fill="#fffdf5"/>
+<text x="69" y="138" font-family="Georgia,serif" font-size="12" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Open a pull request</text>
+</svg>

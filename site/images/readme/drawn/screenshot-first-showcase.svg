@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Screenshot-first showcase README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#d0d8e5"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="25" y="52" font-family="Georgia,serif" font-size="19" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Tide Monitor</text>
+<rect x="25" y="59" width="186" height="81" rx="3" fill="#263e57"/>
+<rect x="25" y="59" width="186" height="13" rx="3" fill="#38566a"/>
+<text x="32" y="68" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#fffdf5" text-anchor="start" xml:space="preserve">HARBOR LEVEL</text>
+<text x="33" y="96" font-family="Georgia,serif" font-size="19" font-weight="400" fill="#fffdf5" text-anchor="start" xml:space="preserve">2.4 m</text>
+<text x="33" y="112" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#d8e6d9" text-anchor="start" xml:space="preserve">24 HOURS</text>
+<path d="M96 85L201 85" fill="none" stroke="#48606c" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M96 99L201 99" fill="none" stroke="#48606c" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M96 113L201 113" fill="none" stroke="#48606c" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M96 127L201 127" fill="none" stroke="#48606c" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M96.0 104.0 L98.1 108.3 L100.2 112.5 L102.2 116.3 L104.3 119.5 L106.4 122.1 L108.5 124.0 L110.6 125.0 L112.6 125.2 L114.7 124.5 L116.8 123.1 L118.9 121.0 L121.0 118.4 L123.0 115.4 L125.1 112.1 L127.2 108.8 L129.3 105.6 L131.4 102.7 L133.4 100.1 L135.5 98.0 L137.6 96.4 L139.7 95.4 L141.8 95.0 L143.8 95.2 L145.9 95.8 L148.0 96.8 L150.1 98.0 L152.2 99.4 L154.2 100.8 L156.3 102.1 L158.4 103.1 L160.5 103.8 L162.6 104.1 L164.6 104.0 L166.7 103.5 L168.8 102.5 L170.9 101.2 L173.0 99.7 L175.0 98.0 L177.1 96.3 L179.2 94.7 L181.3 93.4 L183.4 92.5 L185.4 92.0 L187.5 92.2 L189.6 92.9 L191.7 94.3 L193.8 96.3 L195.8 98.9 L197.9 102.0 L200.0 105.4" fill="none" stroke="#9bdbca" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="25" y="151" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">FIG. 1  /  THE LIVE DASHBOARD</text>
+</svg>

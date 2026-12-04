@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Callout-led guide README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#cadbc3"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="25" y="52" font-family="Georgia,serif" font-size="19" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Before you begin</text>
+<rect x="25" y="63" width="184" height="33" rx="0" fill="#e2edf4"/>
+<rect x="25" y="63" width="3" height="33" rx="0" fill="#497caf"/>
+<text x="35" y="75" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#497caf" text-anchor="start" xml:space="preserve">ⓘ  NOTE</text>
+<text x="35" y="88" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="400" fill="#263b38" text-anchor="start" xml:space="preserve">Save a copy of the config.</text>
+<rect x="25" y="104" width="184" height="33" rx="0" fill="#f7eed9"/>
+<rect x="25" y="104" width="3" height="33" rx="0" fill="#956a25"/>
+<text x="35" y="116" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#956a25" text-anchor="start" xml:space="preserve">△  WARNING</text>
+<text x="35" y="129" font-family="Helvetica,Arial,sans-serif" font-size="9" font-weight="400" fill="#263b38" text-anchor="start" xml:space="preserve">Restart the service after setup.</text>
+</svg>

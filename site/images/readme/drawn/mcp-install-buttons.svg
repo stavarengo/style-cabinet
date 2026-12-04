@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>MCP install buttons README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#d8cde0"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="25" y="52" font-family="Georgia,serif" font-size="17" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Connect your editor</text>
+<rect x="25" y="66" width="89" height="32" rx="5" fill="#497caf"/>
+<g transform="translate(33 75)" fill="none" stroke="#fffdf5" stroke-width="1.5" stroke-linecap="round"><rect width="17" height="14" rx="2"/><path d="M1 4h15M4 8h5m-5 3h8"/></g>
+<text x="57" y="85" font-family="Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#fffdf5" text-anchor="start" xml:space="preserve">Editor</text>
+<rect x="121" y="66" width="89" height="32" rx="5" fill="#578071"/>
+<path d="M130 76l6 6-6 6m8 0h8" fill="none" stroke="#fffdf5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="153" y="85" font-family="Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#fffdf5" text-anchor="start" xml:space="preserve">Terminal</text>
+<text x="25" y="120" font-family="Georgia,serif" font-size="13" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Manual setup</text>
+<text x="25" y="137" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">server.url → /mcp</text>
+</svg>

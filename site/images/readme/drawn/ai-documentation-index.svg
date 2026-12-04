@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>AI documentation index README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#c5dcdb"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="25" y="52" font-family="Georgia,serif" font-size="15.5" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Docs for your assistant</text>
+<rect x="25" y="64" width="78" height="25" rx="3" fill="#263b38"/>
+<text x="35" y="81" font-family="Menlo,monospace" font-size="12" font-weight="400" fill="#fffdf5" text-anchor="start" xml:space="preserve">llms.txt</text>
+<path d="M44 89V134H60M44 106H60" fill="none" stroke="#578071" stroke-width="1.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M62 97h8l4 4v11H62Z" fill="#d8e6d9" stroke="#578071" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="82" y="108" font-family="Menlo,monospace" font-size="10" font-weight="400" fill="#263e57" text-anchor="start" xml:space="preserve">quickstart.md</text>
+<path d="M62 126h8l4 4v11H62Z" fill="#d8e6d9" stroke="#578071" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="82" y="137" font-family="Menlo,monospace" font-size="10" font-weight="400" fill="#263e57" text-anchor="start" xml:space="preserve">api-reference.md</text>
+</svg>

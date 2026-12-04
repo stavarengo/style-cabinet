@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Mascot-led identity README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#c5dcdb"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="24" y="36" width="187" height="94" rx="4" fill="#eeddb7"/>
+<path d="M47 89q-4 -28 19 -38t41 11q9 18 -4 36l-7 11 5 13 -15 -3 -12 -10 -10 8 -15 1 7 -14Z" fill="#578071" stroke="#263b38" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M52 73q12 -10 22 0 11 -9 22 -1l-4 17q-17 16 -36 -1Z" fill="#fffdf5" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="66" cy="78" r="3" fill="#263b38"/>
+<circle cx="84" cy="78" r="3" fill="#263b38"/>
+<path d="M71 84l5 8 6 -9Z" fill="#e8b65f" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="120" y="75" font-family="Georgia,serif" font-size="18" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Meet Pip</text>
+<text x="120" y="94" font-family="Helvetica,Arial,sans-serif" font-size="10" font-weight="400" fill="#263b38" text-anchor="start" xml:space="preserve">A pocket-sized</text>
+<text x="120" y="107" font-family="Helvetica,Arial,sans-serif" font-size="10" font-weight="400" fill="#263b38" text-anchor="start" xml:space="preserve">helper.</text>
+<text x="25" y="145" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">GETTING STARTED  →</text>
+</svg>

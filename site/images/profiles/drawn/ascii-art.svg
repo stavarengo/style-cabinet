@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>ASCII Art profile study</title>
+<rect x="0" y="0" width="240" height="170" fill="#262430" rx="0" stroke="none" stroke-width="1"/>
+<text x="14" y="19" fill="#e8d8ae" font-family="monospace" font-size="6.5" font-weight="650">CAT.TXT / ASCII GALLERY</text>
+<text x="48" y="48" fill="#e8d8ae" font-family="monospace" font-size="19" font-weight="700">/\_____/\</text>
+<text x="48" y="65" fill="#e8d8ae" font-family="monospace" font-size="19" font-weight="700">(  o   o  )</text>
+<text x="48" y="82" fill="#e8d8ae" font-family="monospace" font-size="19" font-weight="700">( == ^ == )</text>
+<text x="48" y="99" fill="#e8d8ae" font-family="monospace" font-size="19" font-weight="700"> )       (</text>
+<text x="48" y="116" fill="#e8d8ae" font-family="monospace" font-size="19" font-weight="700">(  |   |  )</text>
+<text x="48" y="133" fill="#e8d8ae" font-family="monospace" font-size="19" font-weight="700">(__|___|__)</text>
+<path d="M181 115q30 6 23-20-4-10-12-4" fill="none" stroke="#e8d8ae" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="14" y="154" fill="#e8d8ae" font-family="monospace" font-size="6.5" font-weight="650">11 COLS   6 ROWS</text>
+</svg>

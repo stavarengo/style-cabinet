@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Awesome list README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#e8c9c4"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M26 47q11 -9 18 2t18 -2l3 4q-12 15 -23 2 -6 -8 -14 0Z" fill="#ad6591" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="72" y="57" font-family="Georgia,serif" font-size="14" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Awesome field tools</text>
+<rect x="25" y="69" width="3" height="27" rx="0" fill="#578071"/>
+<text x="34" y="78" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">MAPPING</text>
+<text x="34" y="93" font-family="Georgia,serif" font-size="12" font-weight="700" fill="#497caf" text-anchor="start" xml:space="preserve">• Trace</text>
+<text x="94" y="93" font-family="Helvetica,Arial,sans-serif" font-size="10" font-weight="400" fill="#263b38" text-anchor="start" xml:space="preserve">— route editor</text>
+<rect x="25" y="107" width="3" height="27" rx="0" fill="#578071"/>
+<text x="34" y="116" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">COASTAL</text>
+<text x="34" y="131" font-family="Georgia,serif" font-size="12" font-weight="700" fill="#497caf" text-anchor="start" xml:space="preserve">• Buoy</text>
+<text x="94" y="131" font-family="Helvetica,Arial,sans-serif" font-size="10" font-weight="400" fill="#263b38" text-anchor="start" xml:space="preserve">— tide viewer</text>
+</svg>

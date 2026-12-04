@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Holographic Trading Card profile study</title>
+<defs><linearGradient id="foil" x2="95%" y2="100%"><stop offset="0" stop-color="#fcb4cf"/><stop offset="0.33" stop-color="#bcfaf2"/><stop offset="0.67" stop-color="#827be3"/><stop offset="1" stop-color="#fee49b"/></linearGradient></defs>
+<rect x="0" y="0" width="240" height="170" fill="#202139" rx="0" stroke="none" stroke-width="1"/>
+<g transform="rotate(-7 120 84)">
+<rect x="65" y="7" width="111" height="155" fill="url(#foil)" rx="9" stroke="none" stroke-width="1"/>
+<rect x="70" y="12" width="101" height="145" fill="#252c49" rx="6" stroke="none" stroke-width="1"/>
+<text x="78" y="26" fill="#fffbef" font-family="monospace" font-size="6.5" font-weight="650">ADA / RARE</text>
+<rect x="77" y="33" width="87" height="81" fill="url(#foil)" rx="3" stroke="none" stroke-width="1"/>
+<path d="M92 76l29-30 29 30-29 28Z" fill="#615ca4" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M121 46l10 30-10 28-10-28Z" fill="#c8ffe8" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M145 41q0 7 7 7q-7 0 -7 7q0 -7 -7 -7q7 0 7 -7Z" fill="#fffbef" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="78" y="132" fill="#fffbef" font-family="Arial" font-size="12" font-weight="750">CODE MAGE</text>
+<text x="78" y="147" fill="#fffbef" font-family="monospace" font-size="6.5" font-weight="650">ATK 82   DEF 91</text>
+</g>
+<path d="M43 50q0 8 8 8q-8 0 -8 8q0 -8 -8 -8q8 0 8 -8Z" fill="#fffbef" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M195 107q0 5 5 5q-5 0 -5 5q0 -5 -5 -5q5 0 5 -5Z" fill="#fffbef" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

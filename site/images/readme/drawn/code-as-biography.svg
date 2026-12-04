@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Code-as-biography README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#e8c9c4"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="22" y="36" width="191" height="111" rx="3" fill="#263b38"/>
+<text x="29" y="58" font-family="Menlo,monospace" font-size="8" font-weight="400" fill="#94a59d" text-anchor="start" xml:space="preserve">1</text>
+<text x="47" y="58" font-family="Menlo,monospace" font-size="11" font-weight="400" fill="#e8b65f" text-anchor="start" xml:space="preserve">const sam = {</text>
+<text x="29" y="76" font-family="Menlo,monospace" font-size="8" font-weight="400" fill="#94a59d" text-anchor="start" xml:space="preserve">2</text>
+<text x="47" y="76" font-family="Menlo,monospace" font-size="11" font-weight="400" fill="#d8e6d9" text-anchor="start" xml:space="preserve">  builds: &quot;maps&quot;,</text>
+<text x="29" y="94" font-family="Menlo,monospace" font-size="8" font-weight="400" fill="#94a59d" text-anchor="start" xml:space="preserve">3</text>
+<text x="47" y="94" font-family="Menlo,monospace" font-size="11" font-weight="400" fill="#91c8be" text-anchor="start" xml:space="preserve">  uses:   &quot;Rust&quot;,</text>
+<text x="29" y="112" font-family="Menlo,monospace" font-size="8" font-weight="400" fill="#94a59d" text-anchor="start" xml:space="preserve">4</text>
+<text x="47" y="112" font-family="Menlo,monospace" font-size="11" font-weight="400" fill="#dba5a4" text-anchor="start" xml:space="preserve">  work:   &quot;fieldkit&quot;</text>
+<text x="29" y="130" font-family="Menlo,monospace" font-size="8" font-weight="400" fill="#94a59d" text-anchor="start" xml:space="preserve">5</text>
+<text x="47" y="130" font-family="Menlo,monospace" font-size="11" font-weight="400" fill="#e8b65f" text-anchor="start" xml:space="preserve">};</text>
+<path d="M40 43L40 141" fill="none" stroke="#556961" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M51 66L51 118" fill="none" stroke="#52695d" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Matte Clay / Tactile UI profile study</title>
+<defs><linearGradient id="tile" x2="95%" y2="100%"><stop offset="0" stop-color="#fff4e8"/><stop offset="1" stop-color="#eeb6af"/></linearGradient><linearGradient id="orb" x2="95%" y2="100%"><stop offset="0" stop-color="#fff9d6"/><stop offset="0.5" stop-color="#f2ac75"/><stop offset="1" stop-color="#a75c66"/></linearGradient></defs>
+<rect x="0" y="0" width="240" height="170" fill="#e5dbe9" rx="0" stroke="none" stroke-width="1"/>
+<rect x="24" y="30" width="192" height="117" fill="#bfaabb" rx="23" stroke="none" stroke-width="1"/>
+<rect x="23" y="23" width="192" height="117" fill="url(#tile)" rx="23" stroke="none" stroke-width="1"/>
+<ellipse cx="83" cy="105" rx="34" ry="8" fill="#dc9d96" stroke="none" stroke-width="1"/>
+<ellipse cx="82" cy="80" rx="30" ry="30" fill="url(#orb)" stroke="none" stroke-width="1"/>
+<path d="M73 80l8 7 15-19" fill="none" stroke="#fff5d5" stroke-width="6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="123" y="70" fill="#684358" font-family="Arial" font-size="20" font-weight="750">Build</text>
+<text x="123" y="91" fill="#684358" font-family="Arial" font-size="20" font-weight="750">club</text>
+<rect x="120" y="103" width="63" height="17" fill="#d79aa3" rx="9" stroke="none" stroke-width="1"/>
+<text x="130" y="114" fill="#fffbef" font-family="monospace" font-size="6.5" font-weight="650">12 REPOS</text>
+</svg>

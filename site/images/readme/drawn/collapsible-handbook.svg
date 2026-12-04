@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Collapsible handbook README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#d0d8e5"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="25" y="52" font-family="Georgia,serif" font-size="19" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Install Fieldkit</text>
+<text x="26" y="69" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#578071" text-anchor="start" xml:space="preserve">▾</text>
+<text x="42" y="69" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="650" fill="#263b38" text-anchor="start" xml:space="preserve">Linux</text>
+<path d="M25 75L210 75" fill="none" stroke="#b3c1b9" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="26" y="118" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#578071" text-anchor="start" xml:space="preserve">▸</text>
+<text x="42" y="118" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="650" fill="#263b38" text-anchor="start" xml:space="preserve">macOS</text>
+<path d="M25 124L210 124" fill="none" stroke="#b3c1b9" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="26" y="140" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="400" fill="#578071" text-anchor="start" xml:space="preserve">▸</text>
+<text x="42" y="140" font-family="Helvetica,Arial,sans-serif" font-size="11" font-weight="650" fill="#263b38" text-anchor="start" xml:space="preserve">From source</text>
+<path d="M25 146L210 146" fill="none" stroke="#b3c1b9" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="42" y="80" width="164" height="22" rx="2" fill="#263b38"/>
+<text x="48" y="94" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#d8e6d9" text-anchor="start" xml:space="preserve">$ apt install fieldkit</text>
+</svg>

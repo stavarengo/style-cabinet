@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Model card README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#d8cde0"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="25" y="52" font-family="Georgia,serif" font-size="19" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Coast classifier</text>
+<rect x="25" y="64" width="80" height="63" rx="0" fill="#c7dde1"/>
+<path d="M25 127l28.799999999999997 -44.099999999999994 12.8 15.12 11.200000000000001 -22.049999999999997 27.200000000000003 51.03Z" fill="#578071" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<circle cx="43.400000000000006" cy="79.12" r="5.67" fill="#578071"/>
+<path d="M25 121q20 -19 44 -15t36 -28v49H25Z" fill="#497caf" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="116" y="84" font-family="Georgia,serif" font-size="23" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">0.81</text>
+<text x="116" y="100" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">F1 / VALIDATION</text>
+<rect x="116" y="108" width="89" height="5" rx="0" fill="#d8e6d9"/>
+<rect x="116" y="108" width="72" height="5" rx="0" fill="#578071"/>
+<text x="25" y="143" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">LIMIT: CLOUDY SHORELINE IMAGES</text>
+</svg>

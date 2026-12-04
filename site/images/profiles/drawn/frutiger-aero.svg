@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Frutiger Aero profile study</title>
+<defs><linearGradient id="paper" x2="95%" y2="100%"><stop offset="0" stop-color="#3988b3"/><stop offset="0.5" stop-color="#b2e8de"/><stop offset="1" stop-color="#c6e09a"/></linearGradient><linearGradient id="glass" x2="95%" y2="100%"><stop offset="0" stop-color="#f3ffff"/><stop offset="0.5" stop-color="#94dce1"/><stop offset="1" stop-color="#4b9eae"/></linearGradient></defs>
+<rect x="0" y="0" width="240" height="170" fill="url(#paper)" rx="0" stroke="none" stroke-width="1"/>
+<path d="M0 112q61-55 136-9t104-2v69H0Z" fill="#8fc55d" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 139q78-37 139-8t101-10v49H0Z" fill="#5ba664" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="162" cy="66" rx="33" ry="33" fill="url(#glass)" stroke="#d2f6ee" stroke-width="1"/>
+<ellipse cx="152.1" cy="51.15" rx="11.22" ry="4.29" fill="#fffbef" stroke="none" stroke-width="1"/>
+<ellipse cx="203" cy="37" rx="11" ry="11" fill="url(#glass)" stroke="#d2f6ee" stroke-width="1"/>
+<ellipse cx="199.7" cy="32.05" rx="3.74" ry="1.43" fill="#fffbef" stroke="none" stroke-width="1"/>
+<ellipse cx="57" cy="66" rx="18" ry="18" fill="url(#glass)" stroke="#d2f6ee" stroke-width="1"/>
+<ellipse cx="51.6" cy="57.9" rx="6.12" ry="2.34" fill="#fffbef" stroke="none" stroke-width="1"/>
+<text x="15" y="143" fill="#fffbef" font-family="Arial" font-size="19" font-weight="750">Fresh source</text>
+<text x="16" y="157" fill="#fffbef" font-family="monospace" font-size="6.5" font-weight="650">ADA / OPEN TO COLLABORATE</text>
+</svg>

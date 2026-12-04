@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Comparison matrix README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#e9d8b8"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="25" y="52" font-family="Georgia,serif" font-size="17" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Choose a workspace</text>
+<rect x="118" y="61" width="44" height="77" rx="2" fill="#d8e6d9"/>
+<text x="26" y="75" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">Feature</text>
+<text x="123" y="75" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">Local</text>
+<text x="168" y="75" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">Cloud</text>
+<text x="26" y="93" font-family="Helvetica,Arial,sans-serif" font-size="10" font-weight="400" fill="#263b38" text-anchor="start" xml:space="preserve">Offline</text>
+<path d="M25 98L210 98" fill="none" stroke="#b3c1b9" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M132 91l3 3 6 -7" fill="none" stroke="#578071" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M176 91L184 91" fill="none" stroke="#536762" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="26" y="113" font-family="Helvetica,Arial,sans-serif" font-size="10" font-weight="400" fill="#263b38" text-anchor="start" xml:space="preserve">Team sharing</text>
+<path d="M25 118L210 118" fill="none" stroke="#b3c1b9" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M176 111l3 3 6 -7" fill="none" stroke="#578071" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M132 111L140 111" fill="none" stroke="#536762" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="26" y="133" font-family="Helvetica,Arial,sans-serif" font-size="10" font-weight="400" fill="#263b38" text-anchor="start" xml:space="preserve">Sync</text>
+<path d="M25 138L210 138" fill="none" stroke="#b3c1b9" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M176 131l3 3 6 -7" fill="none" stroke="#578071" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M132 131L140 131" fill="none" stroke="#536762" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Wabi-sabi profile study</title>
+<rect x="0" y="0" width="240" height="170" fill="#e8e1d0" rx="0" stroke="none" stroke-width="1"/>
+<path d="M52 82q24-9 85 1-4 36-32 40-30 3-44-13Z" fill="#999581" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M52 82q28 11 85 1" fill="none" stroke="#666a59" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M91 85l7 10-5 8 9 10-4 10" fill="none" stroke="#ceb676" stroke-width="1.5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M49 129q42 4 94-3" fill="none" stroke="#c7bfad" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="156" y="71" fill="#4d5046" font-family="Georgia" font-size="15" font-weight="500">Quiet</text>
+<text x="156" y="91" fill="#4d5046" font-family="Georgia" font-size="15" font-weight="500">tools</text>
+<text x="21" y="151" fill="#4d5046" font-family="monospace" font-size="6.5" font-weight="650">NOTES / 03</text>
+</svg>

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Standard README README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#e8c9c4"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="25" y="52" font-family="Georgia,serif" font-size="19" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Fieldkit</text>
+<path d="M25 59L210 59" fill="none" stroke="#b3c1b9" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="26" y="69" width="55" height="72" rx="2" fill="#e6ebe2"/>
+<text x="30" y="81" font-family="Helvetica,Arial,sans-serif" font-size="8" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Contents</text>
+<text x="30" y="97" font-family="Helvetica,Arial,sans-serif" font-size="8" font-weight="400" fill="#263b38" text-anchor="start" xml:space="preserve">Install</text>
+<text x="30" y="113" font-family="Helvetica,Arial,sans-serif" font-size="8" font-weight="400" fill="#263b38" text-anchor="start" xml:space="preserve">Usage</text>
+<text x="30" y="129" font-family="Helvetica,Arial,sans-serif" font-size="8" font-weight="400" fill="#263b38" text-anchor="start" xml:space="preserve">License</text>
+<text x="91" y="83" font-family="Georgia,serif" font-size="13" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Installation</text>
+<rect x="91" y="90" width="116" height="17" rx="0" fill="#d8e6d9"/>
+<text x="97" y="101" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">$ brew install fieldkit</text>
+<text x="91" y="124" font-family="Georgia,serif" font-size="13" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Usage</text>
+<text x="91" y="140" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">fieldkit init</text>
+</svg>

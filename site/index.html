@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#141c18">
+  <title>Style Cabinet</title>
+  <meta name="description" content="Rafael Stavarengo’s personal reference of design styles: README layouts, interface aesthetics and GitHub profiles, with drawings for every style and reference images where available.">
+  <link rel="canonical" href="https://stavarengo.github.io/style-cabinet/">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Style Cabinet">
+  <meta property="og:title" content="Style Cabinet">
+  <meta property="og:description" content="A personal reference of design styles, for finding the name of a look and pointing a coding agent at it.">
+  <meta property="og:url" content="https://stavarengo.github.io/style-cabinet/">
+  <meta property="og:image" content="https://stavarengo.github.io/style-cabinet/social.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="The Style Cabinet gallery: a dark page of style cards with serif headings.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Style Cabinet">
+  <meta name="twitter:description" content="A personal reference of design styles, for finding the name of a look and pointing a coding agent at it.">
+  <meta name="twitter:image" content="https://stavarengo.github.io/style-cabinet/social.png">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="data.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <main class="wrap" id="top">
+    <section class="hero" aria-labelledby="gallery-title">
+      <div>
+        <h1 id="gallery-title">Style Cabinet</h1>
+        <p>My personal reference of design styles. I use it to find the name of a look I have in mind and to point my coding agent at an example of it.</p>
+      </div>
+      <button class="featured" id="featured" type="button">
+        <img src="images/ui/drawn/museumcore.svg" width="480" height="340" alt="">
+        <span><small>Featured study</small><strong>Museumcore</strong></span>
+      </button>
+    </section>
+
+    <section id="collection" aria-label="Style collection">
+      <div class="toolbar">
+        <div class="categories" id="categories" role="group" aria-label="Category"></div>
+        <label class="search">
+          <span class="magnifier" aria-hidden="true"></span>
+          <input id="query" type="search" aria-label="Search styles" placeholder="Search styles">
+        </label>
+      </div>
+      <div class="filter-bar">
+        <div class="filters" id="filters" role="group" aria-label="Filter styles" hidden></div>
+        <div class="summary">
+          <div class="image-mode" id="image-mode" role="group" aria-label="Card images">
+            <button type="button" value="real" aria-pressed="true">Real</button>
+            <button type="button" value="drawn" aria-pressed="false">Drawn</button>
+          </div>
+          <span id="total" class="total" role="status"></span>
+          <button class="text-button" id="about" type="button">About</button>
+        </div>
+      </div>
+      <div id="groups"></div>
+      <p class="empty" id="empty" hidden>No styles match. <button class="text-button" id="reset" type="button">Clear search and filters</button></p>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <p>Kept by Rafael Stavarengo. <a href="https://github.com/stavarengo/style-cabinet">Source on GitHub</a>. The code is MIT licensed. The reference images keep their own rights.</p>
+      <a href="#top">Back to top</a>
+    </div>
+  </footer>
+
+  <dialog id="dialog" aria-labelledby="dialog-title">
+    <button class="close" type="button" aria-label="Close dialog" autofocus>×</button>
+    <div id="detail"></div>
+    <nav class="related" aria-label="More studies" hidden>
+      <button id="previous" type="button">Previous study</button>
+      <button id="next" type="button">Next study</button>
+    </nav>
+  </dialog>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Public roadmap README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#d0d8e5"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="25" y="52" font-family="Georgia,serif" font-size="19" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Release roadmap</text>
+<path d="M38 70L38 135" fill="none" stroke="#96ac9d" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="30" y="66" width="16" height="16" rx="3" fill="#578071"/>
+<rect x="32" y="68" width="12" height="12" rx="1" fill="#578071"/>
+<path d="M33 74l3 3 6 -7" fill="none" stroke="#fffdf5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="57" y="78" font-family="Georgia,serif" font-size="12" font-weight="400" fill="#263b38" text-anchor="start" xml:space="preserve">Local storage</text>
+<text x="171" y="77" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">DONE</text>
+<rect x="30" y="95" width="16" height="16" rx="3" fill="#578071"/>
+<rect x="32" y="97" width="12" height="12" rx="1" fill="#578071"/>
+<path d="M33 103l3 3 6 -7" fill="none" stroke="#fffdf5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="57" y="107" font-family="Georgia,serif" font-size="12" font-weight="400" fill="#263b38" text-anchor="start" xml:space="preserve">CSV export</text>
+<text x="171" y="106" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">DONE</text>
+<rect x="30" y="124" width="16" height="16" rx="3" fill="#536762"/>
+<rect x="32" y="126" width="12" height="12" rx="1" fill="#fffdf5"/>
+<text x="57" y="136" font-family="Georgia,serif" font-size="12" font-weight="400" fill="#263b38" text-anchor="start" xml:space="preserve">Shared notebooks</text>
+<text x="171" y="135" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">NEXT</text>
+</svg>

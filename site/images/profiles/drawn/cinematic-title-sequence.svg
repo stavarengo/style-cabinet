@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Cinematic Title Sequence profile study</title>
+<defs><linearGradient id="horizon" x2="95%" y2="100%"><stop offset="0" stop-color="#c8a47f"/><stop offset="0.5" stop-color="#6e5552"/><stop offset="1" stop-color="#232533"/></linearGradient></defs>
+<rect x="0" y="0" width="240" height="170" fill="#161a22" rx="0" stroke="none" stroke-width="1"/>
+<rect x="0" y="31" width="240" height="108" fill="url(#horizon)" rx="0" stroke="none" stroke-width="1"/>
+<ellipse cx="167" cy="71" rx="16" ry="16" fill="#edcb95" stroke="none" stroke-width="1"/>
+<path d="M0 128l48-30 30 9 44-23 42 21 41-29 35 13v59H0Z" fill="#504a4d" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 128l47-11 60 8 47-16 86 13v23H0Z" fill="#282c33" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="18" y="49" fill="#fffbef" font-family="monospace" font-size="6.5" font-weight="650">A PROFILE BY</text>
+<text x="17" y="83" fill="#fffbef" font-family="Georgia" font-size="26" font-weight="500">Ada Lin</text>
+<text x="144" y="154" fill="#fffbef" font-family="monospace" font-size="6.5" font-weight="650">SEQUENCE  /  01</text>
+</svg>

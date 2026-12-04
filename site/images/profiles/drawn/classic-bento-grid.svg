@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Classic Bento Grid profile study</title>
+<rect x="0" y="0" width="240" height="170" fill="#e6e2d7" rx="0" stroke="none" stroke-width="1"/>
+<rect x="10" y="11" width="101" height="148" fill="#374e47" rx="11" stroke="none" stroke-width="1"/>
+<path d="M28 76q32-75 63 0-30 20-63 0Z" fill="#c6d9a8" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<ellipse cx="60" cy="64" rx="11" ry="11" fill="#efb286" stroke="none" stroke-width="1"/>
+<text x="21" y="108" fill="#fffbef" font-family="Arial" font-size="21" font-weight="750">Ada Lin</text>
+<text x="21" y="127" fill="#fffbef" font-family="monospace" font-size="6.5" font-weight="650">SYSTEMS DEV</text>
+<rect x="117" y="11" width="113" height="63" fill="#f8f2e4" rx="10" stroke="none" stroke-width="1"/>
+<text x="128" y="28" fill="#172023" font-family="monospace" font-size="6.5" font-weight="650">PINNED PROJECT</text>
+<text x="128" y="55" fill="#172023" font-family="Arial" font-size="18" font-weight="750">Fern CLI</text>
+<rect x="117" y="80" width="54" height="79" fill="#dfb185" rx="9" stroke="none" stroke-width="1"/>
+<rect x="177" y="80" width="53" height="79" fill="#b5c5b2" rx="9" stroke="none" stroke-width="1"/>
+<text x="125" y="124" fill="#172023" font-family="Arial" font-size="21" font-weight="750">24</text>
+<text x="125" y="144" fill="#172023" font-family="monospace" font-size="6.5" font-weight="650">REPOS</text>
+<path d="M187 124l10-17 8 7 11-18" fill="none" stroke="#172023" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="185" y="144" fill="#172023" font-family="monospace" font-size="6.5" font-weight="650">PUSHES</text>
+</svg>

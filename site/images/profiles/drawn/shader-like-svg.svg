@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Shader-like SVG profile study</title>
+<defs><linearGradient id="paper" x2="95%" y2="100%"><stop offset="0" stop-color="#052c49"/><stop offset="0.5" stop-color="#423779"/><stop offset="1" stop-color="#f384a5"/></linearGradient><linearGradient id="liquid" x2="95%" y2="100%"><stop offset="0" stop-color="#6be9d8"/><stop offset="0.33" stop-color="#bab6fc"/><stop offset="0.67" stop-color="#4c3a90"/><stop offset="1" stop-color="#ffbc93"/></linearGradient></defs>
+<rect x="0" y="0" width="240" height="170" fill="url(#paper)" rx="0" stroke="none" stroke-width="1"/>
+<path d="M-12 90C65 145 76 -95 151 32S197 160 260 41" fill="none" stroke="url(#liquid)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-12 97C65 152 76 -88 151 39S197 167 260 48" fill="none" stroke="url(#liquid)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-12 104C65 159 76 -81 151 46S197 174 260 55" fill="none" stroke="url(#liquid)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-12 111C65 166 76 -74 151 53S197 181 260 62" fill="none" stroke="url(#liquid)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-12 118C65 173 76 -67 151 60S197 188 260 69" fill="none" stroke="url(#liquid)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-12 125C65 180 76 -60 151 67S197 195 260 76" fill="none" stroke="url(#liquid)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-12 132C65 187 76 -53 151 74S197 202 260 83" fill="none" stroke="url(#liquid)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-12 139C65 194 76 -46 151 81S197 209 260 90" fill="none" stroke="url(#liquid)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-12 146C65 201 76 -39 151 88S197 216 260 97" fill="none" stroke="url(#liquid)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M-12 153C65 208 76 -32 151 95S197 223 260 104" fill="none" stroke="url(#liquid)" stroke-width="5" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="14" y="20" fill="#fffbef" font-family="monospace" font-size="6.5" font-weight="650">FRAGMENT / README</text>
+<text x="13" y="147" fill="#fffbef" font-family="Arial" font-size="20" font-weight="750">Flow studies</text>
+<text x="166" y="154" fill="#fffbef" font-family="monospace" font-size="6.5" font-weight="650">GLSL / 006</text>
+</svg>

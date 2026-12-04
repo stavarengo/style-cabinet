@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Skeuomorphism profile study</title>
+<rect x="0" y="0" width="240" height="170" fill="#6b4c37" rx="0" stroke="none" stroke-width="1"/>
+<path d="M0 0q70-7 141 0t99-1" fill="none" stroke="#805e44" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 12q70-7 141 0t99-1" fill="none" stroke="#805e44" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 24q70-7 141 0t99-1" fill="none" stroke="#805e44" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 36q70-7 141 0t99-1" fill="none" stroke="#805e44" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 48q70-7 141 0t99-1" fill="none" stroke="#805e44" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 60q70-7 141 0t99-1" fill="none" stroke="#805e44" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 72q70-7 141 0t99-1" fill="none" stroke="#805e44" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 84q70-7 141 0t99-1" fill="none" stroke="#805e44" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 96q70-7 141 0t99-1" fill="none" stroke="#805e44" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 108q70-7 141 0t99-1" fill="none" stroke="#805e44" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 120q70-7 141 0t99-1" fill="none" stroke="#805e44" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 132q70-7 141 0t99-1" fill="none" stroke="#805e44" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 144q70-7 141 0t99-1" fill="none" stroke="#805e44" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 156q70-7 141 0t99-1" fill="none" stroke="#805e44" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M0 168q70-7 141 0t99-1" fill="none" stroke="#805e44" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="31" y="18" width="177" height="137" fill="#503f39" rx="7" stroke="none" stroke-width="1"/>
+<rect x="28" y="15" width="176" height="136" fill="#a66442" rx="7" stroke="none" stroke-width="1"/>
+<rect x="34" y="21" width="164" height="124" fill="none" rx="4" stroke="#deb48a" stroke-width="0.8"/>
+<rect x="44" y="15" width="8" height="136" fill="#7f4b39" rx="0" stroke="none" stroke-width="1"/>
+<rect x="72" y="38" width="103" height="66" fill="#ece0bd" rx="3" stroke="none" stroke-width="1"/>
+<text x="80" y="65" fill="#543b2c" font-family="Georgia" font-size="19" font-weight="500">Field log</text>
+<text x="83" y="86" fill="#735743" font-family="monospace" font-size="6.5" font-weight="650">ADA / DEV NOTES</text>
+<rect x="157" y="111" width="48" height="20" fill="#784a34" rx="6" stroke="none" stroke-width="1"/>
+<ellipse cx="168" cy="121" rx="5" ry="5" fill="#c9aa73" stroke="#5d4636" stroke-width="1"/>
+<path d="M166 121L170 121" fill="none" stroke="#6d5841" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

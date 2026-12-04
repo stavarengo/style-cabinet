@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Release handoff README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#e9d8b8"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="25" y="36" width="184" height="30" rx="0" fill="#263e57"/>
+<text x="32" y="56" font-family="Georgia,serif" font-size="17" font-weight="700" fill="#fffdf5" text-anchor="start" xml:space="preserve">Tide release 0.1</text>
+<text x="26" y="84" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#578071" text-anchor="start" xml:space="preserve">▦</text>
+<text x="45" y="84" font-family="Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Hardware</text>
+<text x="117" y="84" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">x86 / 4 MB RAM</text>
+<path d="M25 90L210 90" fill="none" stroke="#b3c1b9" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="26" y="108" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#578071" text-anchor="start" xml:space="preserve">△</text>
+<text x="45" y="108" font-family="Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Limitations</text>
+<text x="117" y="108" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">Serial input only</text>
+<path d="M25 114L210 114" fill="none" stroke="#b3c1b9" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="26" y="132" font-family="Helvetica,Arial,sans-serif" font-size="13" font-weight="400" fill="#578071" text-anchor="start" xml:space="preserve">↓</text>
+<text x="45" y="132" font-family="Helvetica,Arial,sans-serif" font-size="10" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Install</text>
+<text x="117" y="132" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">Copy to disk</text>
+<path d="M25 138L210 138" fill="none" stroke="#b3c1b9" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+</svg>

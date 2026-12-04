@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Playable profile README study</title>
+<rect x="0" y="0" width="240" height="170" rx="0" fill="#cadbc3"/>
+<rect x="13" y="10" width="214" height="152" rx="4" fill="#233c3c"/>
+<rect x="11" y="8" width="214" height="152" rx="4" fill="#fffdf5"/>
+<text x="24" y="22" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">▤  README.md</text>
+<path d="M23 28L213 28" fill="none" stroke="#a5b4ac" stroke-width="0.6" stroke-linejoin="round" stroke-linecap="round"/>
+<rect x="25" y="40" width="17" height="17" rx="0" fill="#d8e6d9"/>
+<rect x="42" y="40" width="17" height="17" rx="0" fill="#578071"/>
+<rect x="59" y="40" width="17" height="17" rx="0" fill="#d8e6d9"/>
+<rect x="76" y="40" width="17" height="17" rx="0" fill="#578071"/>
+<rect x="93" y="40" width="17" height="17" rx="0" fill="#d8e6d9"/>
+<rect x="110" y="40" width="17" height="17" rx="0" fill="#578071"/>
+<rect x="25" y="57" width="17" height="17" rx="0" fill="#578071"/>
+<rect x="42" y="57" width="17" height="17" rx="0" fill="#d8e6d9"/>
+<rect x="59" y="57" width="17" height="17" rx="0" fill="#578071"/>
+<rect x="76" y="57" width="17" height="17" rx="0" fill="#d8e6d9"/>
+<rect x="93" y="57" width="17" height="17" rx="0" fill="#578071"/>
+<rect x="110" y="57" width="17" height="17" rx="0" fill="#d8e6d9"/>
+<rect x="25" y="74" width="17" height="17" rx="0" fill="#d8e6d9"/>
+<rect x="42" y="74" width="17" height="17" rx="0" fill="#578071"/>
+<rect x="59" y="74" width="17" height="17" rx="0" fill="#d8e6d9"/>
+<rect x="76" y="74" width="17" height="17" rx="0" fill="#578071"/>
+<rect x="93" y="74" width="17" height="17" rx="0" fill="#d8e6d9"/>
+<rect x="110" y="74" width="17" height="17" rx="0" fill="#578071"/>
+<rect x="25" y="91" width="17" height="17" rx="0" fill="#578071"/>
+<rect x="42" y="91" width="17" height="17" rx="0" fill="#d8e6d9"/>
+<rect x="59" y="91" width="17" height="17" rx="0" fill="#578071"/>
+<rect x="76" y="91" width="17" height="17" rx="0" fill="#d8e6d9"/>
+<rect x="93" y="91" width="17" height="17" rx="0" fill="#578071"/>
+<rect x="110" y="91" width="17" height="17" rx="0" fill="#d8e6d9"/>
+<rect x="25" y="108" width="17" height="17" rx="0" fill="#d8e6d9"/>
+<rect x="42" y="108" width="17" height="17" rx="0" fill="#578071"/>
+<rect x="59" y="108" width="17" height="17" rx="0" fill="#d8e6d9"/>
+<rect x="76" y="108" width="17" height="17" rx="0" fill="#578071"/>
+<rect x="93" y="108" width="17" height="17" rx="0" fill="#d8e6d9"/>
+<rect x="110" y="108" width="17" height="17" rx="0" fill="#578071"/>
+<rect x="25" y="125" width="17" height="17" rx="0" fill="#578071"/>
+<rect x="42" y="125" width="17" height="17" rx="0" fill="#d8e6d9"/>
+<rect x="59" y="125" width="17" height="17" rx="0" fill="#578071"/>
+<rect x="76" y="125" width="17" height="17" rx="0" fill="#d8e6d9"/>
+<rect x="93" y="125" width="17" height="17" rx="0" fill="#578071"/>
+<rect x="110" y="125" width="17" height="17" rx="0" fill="#d8e6d9"/>
+<text x="33.5" y="54" font-family="Georgia,serif" font-size="16" font-weight="500" fill="#263b38" text-anchor="middle" xml:space="preserve">♜</text>
+<text x="67.5" y="54" font-family="Georgia,serif" font-size="16" font-weight="500" fill="#263b38" text-anchor="middle" xml:space="preserve">♚</text>
+<text x="84.5" y="88" font-family="Georgia,serif" font-size="16" font-weight="500" fill="#263b38" text-anchor="middle" xml:space="preserve">♟</text>
+<text x="67.5" y="105" font-family="Georgia,serif" font-size="16" font-weight="500" fill="#263b38" text-anchor="middle" xml:space="preserve">♘</text>
+<text x="101.5" y="122" font-family="Georgia,serif" font-size="16" font-weight="500" fill="#263b38" text-anchor="middle" xml:space="preserve">♙</text>
+<text x="50.5" y="139" font-family="Georgia,serif" font-size="16" font-weight="500" fill="#263b38" text-anchor="middle" xml:space="preserve">♔</text>
+<text x="140" y="67" font-family="Georgia,serif" font-size="12" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">Community</text>
+<text x="140" y="84" font-family="Georgia,serif" font-size="21" font-weight="700" fill="#263b38" text-anchor="start" xml:space="preserve">chess</text>
+<text x="140" y="105" font-family="Menlo,monospace" font-size="7" font-weight="600" fill="#536762" text-anchor="start" xml:space="preserve">WHITE TO PLAY</text>
+<rect x="139" y="118" width="69" height="16" rx="3" fill="#263b38"/>
+<text x="173.5" y="129" font-family="Helvetica,Arial,sans-serif" font-size="8" font-weight="650" fill="#fffdf5" text-anchor="middle" xml:space="preserve">Move: Nc5</text>
+</svg>

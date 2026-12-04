@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="340" viewBox="0 0 240 170" role="img">
+<title>Scrapbook / Collage profile study</title>
+<rect x="0" y="0" width="240" height="170" fill="#b89f85" rx="0" stroke="none" stroke-width="1"/>
+<g transform="rotate(-8 92 90)">
+<rect x="20" y="27" width="125" height="108" fill="#efe3c9" rx="0" stroke="none" stroke-width="1"/>
+<path d="M28 46L136 46" fill="none" stroke="#aebbbb" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M28 56L136 56" fill="none" stroke="#aebbbb" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M28 66L136 66" fill="none" stroke="#aebbbb" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M28 76L136 76" fill="none" stroke="#aebbbb" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M28 86L136 86" fill="none" stroke="#aebbbb" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M28 96L136 96" fill="none" stroke="#aebbbb" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M28 106L136 106" fill="none" stroke="#aebbbb" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<path d="M28 116L136 116" fill="none" stroke="#aebbbb" stroke-width="0.7" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="28" y="63" fill="#625046" font-family="Georgia" font-size="16" font-weight="500">Field notes</text>
+<rect x="30" y="80" width="74" height="1.3" fill="#8c7965" rx="0" stroke="none" stroke-width="1"/>
+<rect x="30" y="84" width="59.94" height="1.3" fill="#8c7965" rx="0" stroke="none" stroke-width="1"/>
+<rect x="30" y="88" width="69.56" height="1.3" fill="#8c7965" rx="0" stroke="none" stroke-width="1"/>
+<rect x="30" y="92" width="47.36" height="1.3" fill="#8c7965" rx="0" stroke="none" stroke-width="1"/>
+</g>
+<g transform="rotate(9 157 93)">
+<rect x="103" y="46" width="99" height="82" fill="#fcf3dc" rx="0" stroke="none" stroke-width="1"/>
+<rect x="109" y="52" width="87" height="56" fill="#8ca8a3" rx="0" stroke="none" stroke-width="1"/>
+<ellipse cx="169" cy="67" rx="9" ry="9" fill="#f4d19d" stroke="none" stroke-width="1"/>
+<path d="M109 99l29-30 22 17 20-12 16 15v19h-87Z" fill="#516f62" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="114" y="120" fill="#172023" font-family="monospace" font-size="6.5" font-weight="650">SITE VISIT / 07</text>
+</g>
+<g transform="rotate(-9 152 47)">
+<rect x="129" y="40" width="47" height="10" fill="#d8c688" rx="0" stroke="none" stroke-width="1"/>
+</g>
+<path d="M36 135l53-6 2 17-52 7Z" fill="#b9705e" stroke="none" stroke-width="1" stroke-linejoin="round" stroke-linecap="round"/>
+<text x="44" y="144" fill="#fffbef" font-family="monospace" font-size="6.5" font-weight="650">ARCHIVE</text>
+</svg>
